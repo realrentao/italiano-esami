@@ -1564,79 +1564,9 @@ footer{text-align:center;color:#999;font-size:13px;padding:20px}
 footer a{color:var(--wine);text-decoration:none}
 """
 
-CILS_JS = """var SUBJMAX=20;
-function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]/g,'');}
-function gradeOf(p){if(p>=85)return['Eccellente','#1b7a3d'];if(p>=70)return['Buono','#2e7d32'];if(p>=55)return['Discreto','#b8860b'];if(p>=40)return['Insufficiente','#c0392b'];return['Grave','#7b1e2b'];}
-function verifica(){
-  var items=document.querySelectorAll('.q-item');
-  var score=0,total=0,missing=0;
-  items.forEach(function(el){
-    var t=el.dataset.type;
-    var corr=el.dataset.correct;
-    if(t==='mc'||t==='tf'||t==='match'){
-      el.querySelectorAll('input,select').forEach(function(i){i.disabled=true;});
-      if(!corr){missing++;return;}
-      total++;
-      var ok=false;
-      if(t==='match'){var sel=el.querySelector('select');if(sel&&sel.value===corr)ok=true;}
-      else{var inp=el.querySelector('input:checked');if(inp&&inp.value===corr)ok=true;}
-      if(ok)score++;
-      el.classList.add(ok?'correct':'wrong');
-      var n=document.createElement('div');n.className='q-note '+(ok?'ok':'no');
-      var ctext=el.dataset.ctext||'';
-      n.textContent=ok?'✅ Corretto':'❌ Risposta corretta: '+(ctext||corr);
-      el.appendChild(n);
-    } else if(t==='cloze'){
-      var ans=[];var anyKey=false;
-      el.querySelectorAll('input.blank').forEach(function(inp){
-        if(!inp.dataset.correct){inp.disabled=true;return;}
-        anyKey=true;total++;
-        var v=norm(inp.value);
-        var alts=String(inp.dataset.correct).split('/');
-        var ok2=v.length>0 && alts.some(function(a){return v.indexOf(norm(a))>=0;});
-        if(ok2)score++;
-        inp.classList.add(ok2?'correct':'wrong');
-        ans.push(inp.dataset.correct);
-        inp.disabled=true;
-      });
-      el.querySelectorAll('select.blank-sel').forEach(function(sel){
-        sel.disabled=true;
-        if(!sel.dataset.correct)return;
-        anyKey=true;total++;
-        var ok2 = sel.value && sel.value===sel.dataset.correct;
-        if(ok2)score++;
-        sel.classList.add(ok2?'correct':'wrong');
-        ans.push(sel.dataset.correct);
-      });
-      if(!anyKey){missing++;el.querySelectorAll('input').forEach(function(i){i.disabled=true;});return;}
-      if(ans.length){
-        var cn=document.createElement('div');cn.className='q-note ans';
-        cn.textContent='📝 正确答案：'+ans.join('　');
-        el.appendChild(cn);
-      }
-    } else {
-      el.querySelectorAll('input,select').forEach(function(i){i.disabled=true;});
-    }
-  });
-  document.querySelectorAll('.q-subj').forEach(function(el){el.querySelectorAll('.ref').forEach(function(r){r.hidden=false;});});
-  document.querySelectorAll('.q-oral').forEach(function(el){el.querySelectorAll('.oral-ref').forEach(function(r){r.hidden=false;});});
-  var pct= total? Math.round(score/total*100):0;
-  var g=gradeOf(pct);
-  var box=document.getElementById('result');
-  box.hidden=false;
-  box.innerHTML='<div class="res-score">客观题正确率：<b>'+score+' / '+total+'</b> （'+pct+'%）</div>'+
-    '<div class="res-grade" style="background:'+g[1]+'">'+g[0]+'</div>'+
-    '<div class="res-note">写作 / 口语请在上方展开的参考答案与评分要点自评（本卷主观题满分 '+SUBJMAX+' 分）。'+(missing? '<br>注：有 '+missing+' 题源题库仅提供参考答案文本、未给出逐题答案，未计入统计。':'')+'</div>';
-  box.scrollIntoView({behavior:'smooth'});
-  document.getElementById('btn-check').hidden=true;
-  document.getElementById('btn-reset').hidden=false;
-}
-function resetta(){location.reload();}
-document.addEventListener('play', function(e){
-  if(e.target && e.target.tagName === 'AUDIO'){
-    document.querySelectorAll('audio').forEach(function(a){ if(a!==e.target) a.pause(); });
-  }
-}, true);"""
+CILS_CSS += "\n" + open(os.path.join(SRC_DIR, 'scoring.css'), encoding='utf-8').read()
+# 评分引擎（提交后判分：客观题 20 分制折算 + 主观题自评量表）
+CILS_JS = open(os.path.join(SRC_DIR, 'scoring.js'), encoding='utf-8').read()
 
 
 def render_level(level_code, level_raw, level_line, sub_it, sub_zh, vol_num, theme_it, vol_label=''):
@@ -1711,7 +1641,7 @@ def render_level(level_code, level_raw, level_line, sub_it, sub_zh, vol_num, the
     if theme_it:
         intro += '本级主题：%s。' % esc(theme_it)
     intro += ('CILS 五大模块：听力（Ascolto，真人意大利语音频 + 可折叠原文）、阅读（Lettura）、语法分析（Analisi delle strutture）、'
-              '写作（Produzione scritta）、口语（Produzione orale）。提交后客观题自动判分；写作 / 口语点击「Verifica le risposte」后展开参考答案与评分要点供自评。')
+              '写作（Produzione scritta）、口语（Produzione orale）。提交后按 CILS 20 分制逐模块判分：客观题自动批改（完形按空计分）并折算模块得分；写作 / 口语展开参考答案与评分量表，按维度自评后实时计入总分。')
     return ('<!DOCTYPE html><html lang="it"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width, initial-scale=1">'
             '<title>CILS %s — %s%s</title><style>%s</style></head><body>'
