@@ -5,7 +5,7 @@ Legge i dati strutturati in DATA, genera l'audio TTS (edge-tts) e produce
 """
 import os, asyncio, html, re, random, hashlib
 
-OUT = r"D:\workbuddy工作区\2026-07-10-17-59-50\CELI_Vol1_esami"
+OUT = os.path.dirname(os.path.abspath(__file__))
 VOICE = "it-IT-ElsaNeural"
 
 def esc(s):
@@ -757,7 +757,7 @@ def render_section(sec, lv):
             h += '<div class="q-item q-oral" data-type="oral"><p class="q-stem">%s</p>' % esc(tk["desc"])
             # 评分维度 + 评分说明（默认可见，便于对照学习）
             h += '<div class="oral-scoring">'
-            h += '<div class="score-head">📋 评分维度 · Criteri di valutazione（满分 %d 分）</div>' % tk["points"]
+            h += '<div class="score-head">📋 评分要点 · Criteri di valutazione（参考标准）</div>'
             h += '<ul class="dims">'
             for lbl, d in tk.get("dims", []):
                 h += '<li><b>%s</b> — %s</li>' % (esc(lbl), esc(d))
@@ -942,6 +942,15 @@ document.addEventListener('play', function(e){
 }, true);
 """
 
+# 自评打分引擎（与 CILS 同源）：追加评分样式 / 用 celi_scoring.js 替换旧脚本
+_ENGINE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
+try:
+    CSS = CSS + "\n" + open(os.path.join(_ENGINE_DIR, 'celi_scoring.css'), encoding='utf-8').read()
+    JS = open(os.path.join(_ENGINE_DIR, 'celi_scoring.js'), encoding='utf-8').read()
+except OSError as _e:
+    print("ENGINE LOAD FAIL", _e)
+
+
 def build_page(lv):
     body = ""
     for sec in lv["sections"]:
@@ -961,7 +970,7 @@ def build_page(lv):
   <div class="sub">{subtitle} · {theme}</div>
 </header>
 <main>
-<p class="intro">本卷主题：环境、气候与可持续发展。听力为模拟音频文本（由考官/录音播放），本页已用真人意大利语发音（edge-tts）生成音频，点击 ▶ 即可播放自测。提交后客观题自动判分，写作/口语/改写/开放题展开参考答案与评分要点供自评。</p>
+<p class="intro">本卷主题：环境、气候与可持续发展。听力为模拟音频文本（由考官/录音播放），本页已用真人意大利语发音（edge-tts）生成音频，点击 ▶ 即可播放自测。提交后自动判分：客观题即时核对；写作（三维度自评 + 文本体检）、口语（四维度自评）、改写 / 开放题（对照参考答案自评）实时计入总分。</p>
 {body}
 <button id="btn-check" onclick="verifica()">Verifica le risposte（提交判分）</button>
 <button id="btn-reset" hidden onclick="resetta()">Ricomincia（重做）</button>
@@ -993,7 +1002,7 @@ def build_index(levels):
   <div class="sub">🌱 Ambiente, clima e sostenibilità — 六个等级（A1–C2）考试页面</div>
 </header>
 <main>
-<p class="intro">本卷严格按 CELI（佩鲁贾 CVCL）近年真题模块结构命题，宏观主题为「环境、气候与可持续发展」，六级子主题螺旋上升。点击任意等级进入对应考试页面：含阅读、写作、听力（真人发音音频）、口语，B2/C1/C2 另含「语言能力」模块。提交后客观题自动判分。</p>
+<p class="intro">本卷严格按 CELI（佩鲁贾 CVCL）近年真题模块结构命题，宏观主题为「环境、气候与可持续发展」，六级子主题螺旋上升。点击任意等级进入对应考试页面：含阅读、写作、听力（真人发音音频）、口语，B2/C1/C2 另含「语言能力」模块。提交后客观题自动判分，写作 / 口语 / 改写 / 开放题自评实时计分。</p>
 <div class="index-grid">{cards}</div>
 </main>
 </body>
