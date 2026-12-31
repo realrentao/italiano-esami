@@ -768,11 +768,83 @@ J. Possiamo usare i sensori? — 10. Sì, ma nel rispetto della privacy.
 * P2: 5. Secondo il relatore, la gentrificazione comincia con… a) l'abbandono degli edifici storici b) interventi di riqualificazione e restauro c) la costruzione di nuove periferie；6. Il relatore considera il restauro in sé… a) un bene, se il valore prodotto resta nella comunità b) un danno in ogni caso c) un fatto irrilevante per la vita del quartiere；7. Il problema principale, secondo il relatore, è… a) la lentezza dei cantieri b) la mancanza di alloggi popolari c) a beneficio di chi vada il valore prodotto；8. L'espressione «la riqualificazione diventa espulsione» indica che… a) i lavori sono inutili b) il cambiamento giova a chi non vive nel quartiere c) gli abitanti se ne vanno per scelta
 * P3: 9. B obietta ad A che il ragionamento si inceppa quando si tratta di stabilire… a) chi, esattamente, «abita» la città b) chi sono gli assessori competenti c) chi ha diritto di voto；10. Secondo B, la frase di A rischia di diventare… a) un elogio dei tecnici b) un argomento contro i referendum c) una comoda scusa per rinviare le scelte difficili；11. Alla fine A propone… a) l'abolizione delle assemblee di quartiere b) assemblee vincolanti per i progetti locali e un referendum per le grandi opere c) un referendum consultivo per ogni singolo progetto；12. Il moderatore conclude che il nodo è… a) se coinvolgere o meno i cittadini b) ridurre il numero degli assessori c) stabilire entro quali limiti e condizioni si decide insieme
 
-### 2. Lettura（阅读）⏱ 约 70 分钟 ｜ 3 部分（含句子排序）
+### 2. Lettura（阅读）⏱ 约 70 分钟 ｜ 3 部分（单选 4 + 判断 6 + 排序 12）
 
-* Parte A — Brano di rivista specialistica sulla pianificazione urbana (scelta multipla + inferenza tono/intento).
-* Parte B — Commento editoriale sulla gentrificazione (giudizi vero/falso + individuazione della presa di posizione).
-* Parte C — 11–13 frasi da ordinare (ricostruisci un saggio critico).
+> 「阅读原文（模拟文本）」+ 题（抓主旨、推断态度与意图、识别作者立场、语篇重组）。
+
+**Parte A — Brano di rivista specialistica sulla pianificazione urbana (≈320 词) + 4 单选**
+
+> **Partecipare non è firmare. Il paradosso dell'urbanistica negoziata**
+>
+> Per decenni l'urbanistica italiana ha lavorato per comparti: il piano calato dall'alto, il cittadino informato a cose fatte. Oggi la stagione dei cosiddetti «processi partecipativi» sembra aver invertito la rotta. Eppure basterebbe passare una serata in un'assemblea di quartiere per scoprire che la partecipazione, quando non è progettata con cura, produce l'effetto opposto: allontana i cittadini dalle istituzioni e consegna ai gruppi più organizzati il monopolio della parola.
+>
+> Il punto è che la partecipazione non è un rito, ma un'infrastruttura. Richiede regole, tempi, dati accessibili, facilitatori preparati e, soprattutto, la disponibilità a dichiarare in anticipo che cosa è negoziabile e che cosa non lo è. Senza queste condizioni l'assemblea si riduce a una vetrina: si raccolgono suggerimenti che nessuno trasformerà in delibera, e la delusione che ne segue è la vera nemica del progetto.
+>
+> Dove invece i percorsi funzionano — come in alcune esperienze di bilancio partecipativo o nei laboratori di progettazione dei parchi urbani — si osserva un effetto meno visibile ma più profondo: gli abitanti smettono di percepirsi come utenti di servizi e cominciano a ragionare come co-progettisti. Il sapere tecnico non viene umiliato: viene messo alla prova da un sapere diverso, fatto di orari, percorsi e conflitti quotidiani che nessuna mappa registra.
+>
+> Resta un rischio, ed è politico più che tecnico: che la partecipazione venga invocata per legittimare decisioni già prese. Contro questo rischio non esistono scorciatoie. L'unico rimedio è la trasparenza del processo: verbali pubblici, risposte motivate, un «no» scritto quando occorre. La città democratica non nasce dal consenso unanime; nasce dalla possibilità di dissentire senza essere espulsi dalla conversazione.
+
+13. Secondo l'autore, una partecipazione «non progettata con cura»…　A. avvicina i cittadini alle istituzioni　B. allontana i cittadini e avvantaggia i gruppi più organizzati　C. accelera l'approvazione dei progetti　D. riduce il numero degli incontri
+
+14. L'espressione «la partecipazione non è un rito, ma un'infrastruttura» serve a sottolineare che essa…　A. va celebrata in occasioni pubbliche　B. richiede regole, tempi, dati e competenze　C. è un lusso per pochi esperti　D. può essere sostituita da un referendum
+
+15. Quando i percorsi funzionano, secondo il testo, gli abitanti…　A. delegano ogni scelta ai tecnici　B. smettono di interessarsi ai servizi　C. passano da utenti a co-progettisti　D. chiedono più fondi pubblici
+
+16. Con la frase finale, l'autore intende dire che la democrazia urbana si fonda…　A. sull'unanimità delle decisioni　B. sulla possibilità di dissentire senza essere esclusi　C. sulla rapidità delle delibere　D. sulla mediazione dei tecnici
+
+**Parte B — Commento editoriale sulla gentrificazione (≈300 词) + 6 判断（Vero/Falso）**
+
+> **Il quartiere non è una vetrina**
+>
+> Si discute, a proposito del centro storico, se la gentrificazione sia un destino inevitabile. La vulgata vuole che i quartieri seguano una sorta di legge naturale: arrivano gli artisti, salgono gli affitti, se ne vanno i poveri, e tutto questo sarebbe il prezzo della «rinascita». La tesi è comoda, perché solleva la politica da ogni responsabilità. Ma i processi urbani non sono stagioni: sono decisioni. Ogni famiglia allontanata da un affitto insostenibile racconta di una mancata regolazione, di un vincolo rimosso, di un patrimonio pubblico svenduto.
+>
+> Nessuno, qui, rimpiange i portoni scrostati e le piazze deserte di trent'anni fa. Il restauro è un bene, i nuovi servizi sono un bene. Il punto è chi se ne giova: se la valorizzazione produce ricchezza per chi già possiede immobili e caccia i residenti, allora quella ricchezza è un prelievo, non uno sviluppo.
+>
+> Serve allora dire con chiarezza che cosa si può fare e che nessuno ha il coraggio di proporre: limiti agli affitti brevi, quote riservate di edilizia pubblica nei nuovi interventi, patti di quartiere vincolanti per i nuovi esercizi commerciali. E la partecipazione non può ridursi all'ennesimo confronto simbolico: gli abitanti devono poter decidere con regole chiare, non essere soltanto ascoltati.
+>
+> La città che vogliamo non è una vetrina per chi la visita, ma un luogo in cui chi la abita possa restare. Il resto sono chiacchiere.
+
+17. L'autore sostiene che la gentrificazione sia un fenomeno naturale e ineluttabile.　(Vero / Falso)
+
+18. Secondo l'editoriale, il restauro e i nuovi servizi sono in sé un bene.　(Vero / Falso)
+
+19. Per l'autore, la valorizzazione che espelle i residenti produce sviluppo per tutti.　(Vero / Falso)
+
+20. L'articolo propone limiti agli affitti brevi e quote di edilizia pubblica.　(Vero / Falso)
+
+21. L'autore ritiene che la partecipazione dei cittadini sia già sufficiente e ben funzionante.　(Vero / Falso)
+
+22. L'ultima frase indica che l'autore considera retoriche le promesse senza interventi concreti.　(Vero / Falso)
+
+**Parte C — Riordino (12 frasi)**
+
+> Riordina le frasi da A a L per ricostruire il saggio critico. Per ogni frase scegli la posizione corretta (1–12).
+
+A. La retorica della rinascita urbana tende a presentare il cambiamento come un processo neutro, guidato dal mercato.
+
+B. Le regole possibili sono note: limiti ai canoni d'affitto, quote di edilizia pubblica, spazi sottratti alla speculazione.
+
+C. Il risultato è un paradosso: più il quartiere si abbellisce, più perde la propria identità sociale.
+
+D. Quando il valore prodotto da questi attori non torna a chi abita il quartiere, la riqualificazione si rovescia in espulsione.
+
+E. La partecipazione, tuttavia, non è un rito consolatorio: richiede dati pubblici, tempi certi e il potere reale di cambiare le scelte.
+
+F. Un quartiere non è un insieme di edifici, ma una trama di relazioni che si depositano nel tempo.
+
+G. A questo punto la politica si trova davanti a un bivio: lasciare che il mercato decida o stabilire regole.
+
+H. In realtà la trasformazione ha sempre degli artefici: amministrazioni che deliberano, banche che finanziano, imprese che investono.
+
+I. Solo così la città resta un bene comune e non diventa la vetrina di chi può permettersela.
+
+J. I residenti storici vengono spinti verso la periferia da affitti crescenti o da sfratti senza alternative abitative.
+
+K. Per questo ogni intervento di riqualificazione tocca due cose insieme: i muri e i legami che tra i muri si erano formati.
+
+L. Nessuna di queste misure funziona, però, se gli abitanti non sono messi in condizione di decidere.
+
+> ✅ Ordine corretto: F K A H D J C G B L E I
 
 ### 3. Analisi delle strutture（语法）⏱ 约 75 分钟 ｜ 65 题（4 部分）
 
@@ -905,6 +977,8 @@ J. Possiamo usare i sensori? — 10. Sì, ma nel rispetto della privacy.
 
 * **Ascolto**: P1: 1-c, 2-a, 3-b, 4-c；P2: 5-b, 6-a, 7-c, 8-b；P3: 9-a, 10-c, 11-b, 12-c
 
+* **Lettura**: P1: 13-b, 14-b, 15-c, 16-b；P2: 17-f, 18-v, 19-f, 20-v, 21-f, 22-v；P3: F K A H D J C G B L E I
+
 **Analisi**：1.che 2.che 3.cui 4.che 5.dove 6.di cui 7.dove 8.che 9.la cui 10.perché 11.quando 12.sebbene 13.al quale 14.dove 15.che 16.poiché 17.ai quali 18.se 19.dove 20.benché 21.fosse 22.sia 23.sono 24.è uscita 25.deve 26.ha 27.siano 28.avrebbe potuto 29.si riunirà 30.È 31.piovesse 32.sono aumentati 33.respinga 34.detto 35.ci saranno 36.è 37.fosse 38.Costruire 39.abbia 40.Nonostante 41.D 42.A 43.C 44.B 45.D 46.C 47.A 48.B 49.C 50.D 51.A 52.C 53.B 54.D 55.A 56.Il piano urbanistico è stato approvato dalla giunta. 57.Le famiglie povere vengono cacciate dalla speculazione edilizia. 58.Il sindaco ha dichiarato che avrebbe costruito case popolari. 59.Si deve tutelare il diritto alla casa. 60.Gli spazi pubblici sono tutelati da una legge. 61.L'urbanista ha affermato che la partecipazione è fondamentale. 62.Il centro sta venendo trasformato dalla gentrificazione. 63.I ceti meno abbienti sono stati esclusi dal dibattito. 64.Gli abitanti hanno detto di volere un parco. 65.La riqualificazione sarà finanziata dal comune.
 
 **Scrittura 范例（sintesi）**：Prova1 (\~270 词) deve articolare tesi (la gentrificazione come effetto di politiche e flussi di capitale, non fatalità), antitesi (chi la difende come rivitalizzazione), e conclusione con proposte di housing sociale e partecipazione. Prova2 lettera con registro formale, congiuntivo/condizionale, struttura: presa di posizione → argomenti → richiesta.
@@ -948,11 +1022,95 @@ J. Possiamo usare i sensori? — 10. Sì, ma nel rispetto della privacy.
 * P2: 5. Per A, lo spazio pubblico contemporaneo… a) è troppo frequentato b) è progettato senza margine per l'imprevisto c) riceve fondi eccessivi；6. Per B, lo svuotamento degli spazi pubblici dipende… a) dall'individualismo che il progetto si limita a rispecchiare b) dall'eccesso di progettazione c) dalla mancanza di fondi；7. Accusando B di «romanticizzare lo spontaneo», A intende dire che B… a) dà ragione al progetto b) propone un compromesso c) idealizza ciò che non è previsto；8. Il moderatore riassume così: ad A manca l'imprevedibilità, a B… a) il desiderio condiviso b) la competenza tecnica c) la memoria storica
 * P3: 9. Il servizio sottolinea che l'assessore definisce «inutilizzato» il parco… a) perché è rimasto chiuso per trent'anni b) benché ospitasse già il mercato popolare c) perché è stato danneggiato；10. L'espressione «trasferimento di sovranità» si riferisce al fatto che… a) la giunta comunale è cambiata b) il mercato popolare è stato spostato altrove c) la società privata potrà decidere orari, accessi e tipo di eventi；11. La frase finale «a chi la città abbia restituito il proprio parco» ha tono… a) entusiasta b) ironico c) burocratico；12. Nel complesso, il servizio insinua che il parco… a) sia stato di fatto consegnato a un privato b) sarà restituito agli abitanti del quartiere c) resterà aperto solo di notte
 
-### 2. Lettura（阅读）⏱ 约 80 分钟 ｜ testo letterario/giuridico/accademico（含抽象与象征分析）+ 句子排序
+### 2. Lettura（阅读）⏱ 约 80 分钟 ｜ 3 部分（单选 5 + 判断 6 + 排序 14）
 
-* Parte A — Saggio critico sul "diritto alla città" (analisi di metafore, posizione dell'autore, ironia).
-* Parte B — Testo giuridico/urbanistico (clausole, implicazioni).
-* Parte C — 13–15 frasi da ordinare (ricoordinamento di un saggio complesso).
+> 「阅读原文（模拟文本）」+ 题（抽象与象征分析、隐喻与反讽、条文推断、复杂语篇重组）。
+
+**Parte A — Saggio critico sul «diritto alla città» (≈450 词) + 5 单选**
+
+> **Il diritto alla città come diritto di abitare il conflitto**
+>
+> «Il diritto alla città» è una formula che ha fatto fortuna perché sembra dire tutto e non dice nulla. Nata come rivendicazione dei movimenti urbani degli anni Sessanta, è stata via via assorbita nel lessico delle amministrazioni, dove oggi designa più spesso un programma di animazione culturale che un titolo giuridico. Eppure la sua forza sta proprio in questa ambiguità: chi la invoca chiede di contare nelle decisioni che riguardano lo spazio in cui vive, e dunque di uscire dalla condizione di ospite della propria città.
+>
+> Il punto merita di essere precisato contro ogni lettura consolatoria. Il diritto alla città non è il diritto di «avere» una casa, un parco o un servizio: è il diritto di «fare» la città, di intervenire nella scrittura materiale dei luoghi. Chi lo riduce a una questione di dotazioni urbane lo traduce nel linguaggio dell'amministrazione, che misura ciò che sa contare: metri quadri, posti letto, orari di apertura. Ma il potere di decidere che cosa significhi «servizio», «verde» o «sicurezza» non si misura a metri quadri.
+>
+> Si obietterà che si tratta di un'utopia buona per i convegni. L'obiezione è più interessante di quanto sembri, perché confessa la propria posta in gioco: chiamare utopia ciò che non si vuole finanziare è sempre stata la più elegante delle censure. Il diritto alla città resta, in negativo, un limite: nessuno può espellere popolazioni intere per aumentare il valore di un metro quadro; nessuno può recintare uno spazio pubblico e chiamarlo «riqualificazione». E un limite, a differenza di un sogno, si può far valere.
+>
+> La città, d'altronde, non è un edificio: è ciò che accade tra gli edifici. E ciò che accade tra gli edifici — l'incontro, il conflitto, il gioco, la memoria — non è mai stato messo a bilancio. Il compito di chi rivendica un diritto alla città non è dunque sostituire i tecnici, ma restituire alle parole il loro costo: dire che ogni scelta sullo spazio è una scelta su chi avrà il diritto di restare.
+
+13. Secondo l'autore, il successo della formula «diritto alla città» dipende…　A. dalla sua precisione giuridica　B. dalla sua ambiguità, che permette di invocarla da posizioni diverse　C. dalla sua origine accademica　D. dal fatto di essere prevista da una legge
+
+14. Distinguendo tra diritto di «avere» e diritto di «fare», l'autore sostiene che il diritto alla città consista…　A. nella dotazione di case, parchi e servizi　B. nella partecipazione attiva alla trasformazione dei luoghi　C. nell'accesso ai programmi culturali　D. nella proprietà dell'abitazione
+
+15. L'affermazione «chiamare utopia ciò che non si vuole finanziare è sempre stata la più elegante delle censure» mostra che l'autore accoglie l'obiezione dell'utopismo con…　A. piena adesione　B. indifferenza　C. ironica diffidenza　D. disprezzo per i convegni
+
+16. L'immagine della città come «ciò che accade tra gli edifici» serve a sostenere che…　A. l'edilizia non ha alcuna importanza　B. ciò che sfugge al bilancio economico è il cuore della vita urbana　C. la città va misurata in metri quadri　D. il conflitto è un difetto da eliminare
+
+17. Qual è la tesi conclusiva del saggio?　A. I tecnici vanno sostituiti dagli abitanti　B. Ogni scelta sullo spazio è una scelta politica su chi avrà il diritto di restare　C. Il diritto alla città non ha alcun valore giuridico　D. I bilanci pubblici vanno aboliti
+
+**Parte B — Testo giuridico/urbanistico: clausole e implicazioni (≈300 词) + 6 判断（Vero/Falso）**
+
+> **Convenzione per la concessione del Parco di Porta Nuova (estratto)**
+>
+> **Art. 1 — Oggetto e durata.** Il Comune concede alla società «Nuova Porta S.p.A.» la gestione del Parco di Porta Nuova per anni trenta, rinnovabili per una sola volta.
+>
+> **Art. 2 — Progetto di riqualificazione.** Il concessionario si impegna a finanziare la riqualificazione dell'area secondo un progetto approvato dalla Giunta, sentita la commissione consiliare competente.
+>
+> **Art. 3 — Area del mercato popolare.** Entro il primo anno il concessionario restituisce al quartiere l'area del mercato popolare, oggi recintata, garantendone l'accesso a titolo gratuito.
+>
+> **Art. 4 — Organizzazione degli spazi.** Il concessionario ha facoltà di disciplinare orari di apertura, modalità di accesso e tipologia degli eventi, dandone comunicazione al Comune con almeno venti giorni di preavviso. Eventuali limitazioni all'accesso pubblico devono essere motivate da esigenze di sicurezza o di manutenzione.
+>
+> **Art. 5 — Modifiche al progetto.** Le varianti che comportano un aumento dei costi a carico del Comune sono ammesse solo previa approvazione del Consiglio comunale.
+>
+> **Art. 6 — Inadempienze.** La convenzione non prevede clausole di recesso anticipato. In caso di inadempimento del concessionario, il Comune può risolvere il contratto soltanto dopo due diffide formali rimaste senza effetto.
+>
+> **Art. 7 — Controversie.** Per ogni controversia è competente il Tribunale del capoluogo.
+
+18. La concessione dura trent'anni ed è rinnovabile una sola volta.　(Vero / Falso)
+
+19. Il concessionario deve restituire al quartiere l'area del mercato popolare entro il primo anno, garantendone l'accesso gratuito.　(Vero / Falso)
+
+20. Il concessionario può fissare orari e tipologia degli eventi senza comunicarlo al Comune.　(Vero / Falso)
+
+21. Un aumento dei costi a carico del Comune richiede l'approvazione del Consiglio comunale.　(Vero / Falso)
+
+22. In caso di inadempimento, il Comune può risolvere il contratto dopo una sola diffida.　(Vero / Falso)
+
+23. Nel complesso, la convenzione attribuisce al concessionario ampi poteri di gestione e al Comune un controllo limitato a pochi passaggi formali.　(Vero / Falso)
+
+**Parte C — Riordino (14 frasi)**
+
+> Riordina le frasi da A a N per ricostruire il saggio critico. Per ogni frase scegli la posizione corretta (1–14).
+
+A. La città contemporanea tende invece a trattare lo spazio comune come un vuoto da riempire, preferibilmente con attività redditizie.
+
+B. Di fronte a questo esito, la risposta frequente è un appello al «ritorno alla comunità», che suona rassicurante ma equivoco.
+
+C. Per questo la sua crisi non è questione di arredo urbano, né di fondi, ma di qualità della vita politica.
+
+D. Si comprende allora perché il diritto alla città non possa accontentarsi di una tutela formale.
+
+E. E l'ospite, per definizione, non ha titolo per decidere come quello spazio debba essere usato.
+
+F. Tali condizioni sono anzitutto negative: nessuno può essere espulso dallo spazio pubblico per ragioni economiche o culturali.
+
+G. Se è così, il compito della politica non è difendere un'identità perduta, ma garantire condizioni in cui nuove pratiche possano nascere.
+
+H. Lo spazio pubblico non è ciò che resta quando si sottrae il costruito: è il luogo in cui una società si espone a sé stessa.
+
+I. Il circolo è vizioso: più lo spazio è progettato per essere consumato, più si svuota di quella vita imprevedibile che dovrebbe ospitare.
+
+J. Si tratta, più radicalmente, di decidere chi abbia il diritto di dire che cosa la città debba diventare.
+
+K. Da qui deriva la proliferazione di piazze sorvegliate, parchi recintati e accessi regolati da tornelli o biglietti.
+
+L. Eppure la comunità non è un dato naturale da restaurare: è un effetto, fragile e sempre contestato, di pratiche condivise.
+
+M. Sono anche positive: orari accessibili, risorse per l'iniziativa collettiva, un diritto di parola che non dipenda dal reddito.
+
+N. Tali dispositivi non hanno soltanto un valore economico: insegnano a chi li attraversa di essere ospite, non abitante.
+
+> ✅ Ordine corretto: H C A K N E I B L G F M D J
 
 ### 3. Analisi delle strutture（语法）⏱ 约 90 分钟 ｜ 65 题（4 部分）
 
@@ -1084,6 +1242,8 @@ J. Possiamo usare i sensori? — 10. Sì, ma nel rispetto della privacy.
 ### ✅ C2 答案与评分
 
 * **Ascolto**: P1: 1-b, 2-a, 3-c, 4-b；P2: 5-b, 6-a, 7-c, 8-a；P3: 9-b, 10-c, 11-b, 12-a
+
+* **Lettura**: P1: 13-b, 14-b, 15-c, 16-b, 17-b；P2: 18-v, 19-v, 20-f, 21-v, 22-f, 23-v；P3: H C A K N E I B L G F M D J
 
 **Analisi**：1.Né/né 2.quanto 3.Sebene 4.dove 5.la 6.Ciò 7.bensì 8.è 9.Ove 10.ma 11.Qualora 12.cui 13.Purché 14.tanto 15.Ancorché 16.che 17.Sicché 18.si 19.Non 20.Affinché 21.avrebbe 22.sia 23.Stante 24.si 25.viene 26.fosse 27.Trattandosi 28.è 29.risponda 30.Visti 31.provveda 32.Nonostante 33.cui 34.che 35.ha 36.Essendosi 37.quanto 38.sarebbe 39.Allorché 40.si 41.B 42.C 43.B 44.B 45.C 46.B 47.C 48.B 49.A 50.D 51.B 52.A 53.A 54.B 55.B 56.Il carattere pubblico della piazza è stato cancellato dalla mercificazione. 57.Si deve tutelare il diritto alla città. 58.Il filosofo ha scritto che la città è un bene comune. 59.Gli spazi stanno venendo trasformati dal mercato. 60.Il verde non solo migliora l'aria, ma anche favorisce la socialità. 61.L'assessore ha dichiarato che avrebbe riqualificato la periferia. 62.Si devono rispettare gli spazi pubblici. 63.Il diritto all'abitare può essere tutelato da una legge. 64.Gli abitanti hanno chiesto di partecipare. 65.I più fragili sono esclusi dalla pianificazione.
 

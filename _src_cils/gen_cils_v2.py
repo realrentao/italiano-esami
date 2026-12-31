@@ -1285,6 +1285,27 @@ def parse_text_heading(s):
     return None
 
 
+ORDER_FRAG_RE = re.compile(r'^([A-N])\.\s+(.+)$')
+ORDER_SOL_RE = re.compile(r'^>?\s*\*{0,2}(?:✅\s*)?Ordine corretto\*{0,2}\s*[:：]\s*(.+)$')
+
+
+def order_block_html(frags, letters):
+    """句子排序题：打乱的句子（A–N）各配一个「位置」下拉，复用 data-type=match 的判分。"""
+    n = len(frags)
+    pos = {L: k + 1 for k, L in enumerate(letters)}
+    opts_html = '<option value="">— posizione —</option>' + ''.join(
+        '<option value="%d">%d° posto</option>' % (k, k) for k in range(1, n + 1))
+    out = []
+    for letter, text in frags:
+        c = pos.get(letter, 0)
+        out.append(
+            '<div class="q-item" data-type="match" data-correct="%s" data-ctext="%s">'
+            '<p class="q-stem"><b>%s.</b> %s</p><select class="match-sel">%s</select></div>' % (
+                str(c) if c else '', esc('%d° posto' % c) if c else '',
+                esc(letter), inline(text), opts_html))
+    return out
+
+
 def render_lettura(lines, ans_mod, ctx):
     """阅读模块：文本段落（含引用块）→ .text 卡片；题目 → 交互题卡；标题按后文决定 h4/h3。"""
     instr, rest = take_instr(lines)
@@ -1315,10 +1336,37 @@ def render_lettura(lines, ans_mod, ctx):
         flush_q()
         flush_text()
 
-    for raw in rest:
+    skip_until = -1
+    for ridx, raw in enumerate(rest):
+        if ridx <= skip_until:
+            continue
         s = raw.strip()
         if not s or s in SEP:
             continue
+        mfrag = ORDER_FRAG_RE.match(s)
+        if mfrag:
+            # 连续 ≥5 条「A. …」句子 + 紧随其后的「✅ Ordine corretto: …」→ 渲染为交互排序题
+            frags, j = [], ridx
+            while j < len(rest):
+                tj = rest[j].strip()
+                if not tj:
+                    j += 1
+                    continue
+                mj = ORDER_FRAG_RE.match(tj)
+                if not mj:
+                    break
+                frags.append((mj.group(1), mj.group(2).strip()))
+                j += 1
+            k = j
+            while k < len(rest) and not rest[k].strip():
+                k += 1
+            sol = ORDER_SOL_RE.match(rest[k].strip()) if k < len(rest) else None
+            letters = re.findall(r'[A-N]', sol.group(1)) if sol else []
+            if len(frags) >= 5 and len(letters) == len(frags) and set(letters) == {L for L, _ in frags}:
+                flush_all()
+                out.extend(order_block_html(frags, letters))
+                skip_until = k
+                continue
         hm = re.match(r'^#{2,4}\s*(.+)$', s)
         bm = None if hm else re.match(r'^\*\*(.+?)\*\*\s*(.*)$', s)
         if hm or bm:
