@@ -28,7 +28,7 @@ pre{white-space:pre-wrap;margin:0;font-family:"Courier New",monospace;font-size:
 .opts{display:flex;flex-direction:column;gap:6px}
 .opt{display:flex;align-items:center;gap:8px;cursor:pointer;padding:4px 6px;border-radius:6px}
 .opt:hover{background:#f3ede3}
-.match-sel{font-size:15px;padding:5px 8px;border-radius:6px;border:1px solid #bbb;margin-top:4px}
+.match-sel{font-size:15px;padding:5px 8px;border-radius:6px;border:1px solid #bbb;margin-top:4px;max-width:100%;box-sizing:border-box}
 .blank{font-size:15px;padding:3px 6px;border:1px solid #bbb;border-radius:6px;margin:0 4px}
 .blank.correct{border-color:var(--ok);background:#eafaf0}
 .blank.wrong{border-color:var(--no);background:#fdeceb}
@@ -71,7 +71,8 @@ audio{width:100%;margin-bottom:8px;display:block}
 .transcript pre{margin-top:0}
 #btn-check{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--wine);color:#fff;border:none;font-size:17px;font-weight:700;padding:13px 30px;border-radius:30px;cursor:pointer;box-shadow:0 4px 14px rgba(123,30,43,.4);z-index:10}
 #btn-check:hover{background:var(--wine2)}
-#btn-reset{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);margin-left:170px;background:#555;color:#fff;border:none;font-size:15px;padding:13px 22px;border-radius:30px;cursor:pointer;z-index:10}
+#btn-reset{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);margin-left:0;background:#555;color:#fff;border:none;font-size:15px;padding:13px 22px;border-radius:30px;cursor:pointer;z-index:10}
+@media (max-width:600px){#btn-check{font-size:15px;padding:11px 22px}#btn-reset{font-size:14px;padding:11px 18px}}
 #result{margin-top:20px;padding:18px 20px;border-radius:12px;background:#fff;border:2px solid var(--wine);text-align:center}
 .res-score{font-size:18px;margin-bottom:10px}
 .res-grade{display:inline-block;color:#fff;font-weight:800;font-size:22px;padding:6px 22px;border-radius:10px;margin-bottom:8px}
@@ -109,6 +110,15 @@ Task：① 准备 3–4 分钟演讲：&quot;Fino a che punto la società ha il 
 
 function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]/g,'');}
 function gradeOf(p){if(p>=85)return['Eccellente','#1b7a3d'];if(p>=70)return['Buono','#2e7d32'];if(p>=55)return['Discreto','#b8860b'];if(p>=40)return['Insufficiente','#c0392b'];return['Grave','#7b1e2b'];}
+function clozeOk(val, correct){
+  var nv=norm(val); if(!nv) return false;
+  var raw=String(correct||'');
+  var cands=[raw, raw.replace(/[（(][^（）()]*[）)]/g,' ')];
+  var alts=raw.split(/\s*[\/|｜]\s*/);
+  for(var i=0;i<alts.length;i++){ cands.push(alts[i].replace(/[（(][^（）()]*[）)]/g,' ')); }
+  for(var j=0;j<cands.length;j++){ var c=norm(cands[j]); if(c && c===nv) return true; }
+  return false;
+}
 function verifica(){
   var items=document.querySelectorAll('.q-item');
   var score=0,total=0;
@@ -119,6 +129,7 @@ function verifica(){
       var ok=false,corr=el.dataset.correct;
       if(t==='match'){var sel=el.querySelector('select');if(sel&&sel.value===corr)ok=true;}
       else{var inp=el.querySelector('input:checked');if(inp&&inp.value===corr)ok=true;}
+      if(ok)score++;
       el.classList.add(ok?'correct':'wrong');
       var n=document.createElement('div');n.className='q-note '+(ok?'ok':'no');
       n.textContent=ok?'✅ Corretto':'❌ Risposta corretta: '+el.dataset.ctext;
@@ -127,8 +138,7 @@ function verifica(){
     } else if(t==='cloze'){
       el.querySelectorAll('input.blank').forEach(function(inp){
         total++;
-        var v=norm(inp.value);
-        var ok2=v.length>0 && v.indexOf(norm(inp.dataset.correct))>=0;
+        var ok2=clozeOk(inp.value, inp.dataset.correct);
         if(ok2)score++;
         inp.classList.add(ok2?'correct':'wrong');
         if(!ok2){var s=document.createElement('span');s.className='anshint';s.textContent=' ✓ '+inp.dataset.correct;inp.insertAdjacentElement('afterend',s);}

@@ -1571,6 +1571,14 @@ header.top .home{color:#fff;text-decoration:none;font-size:13px;opacity:.9;borde
 header.top .home:hover{opacity:1;background:rgba(255,255,255,.12)}
 footer{text-align:center;color:#999;font-size:13px;padding:20px}
 footer a{color:var(--wine);text-decoration:none}
+/* ---- 移动端修复：提交后按钮、配对下拉、长选项不再横向溢出 ---- */
+#btn-reset{margin-left:0}
+select.match-sel{max-width:100%;box-sizing:border-box}
+.asc-opt__v{min-width:0;overflow-wrap:anywhere}
+@media (max-width:600px){
+  #btn-check{font-size:15px;padding:11px 22px}
+  #btn-reset{font-size:14px;padding:11px 18px}
+}
 """
 
 CILS_CSS += "\n" + open(os.path.join(SRC_DIR, 'scoring.css'), encoding='utf-8').read()
