@@ -738,9 +738,35 @@ J. Possiamo usare i sensori? — 10. Sì, ma nel rispetto della privacy.
 
 > 「听力原文（模拟音频文本）」+ 理解题（抓取主旨、推断态度、隐含意义）。
 
-* Parte A — Intervista a un urbanista sulla pianificazione partecipativa.
-* Parte B — Conferenza sulla gentrificazione di un quartiere storico.
-* Parte C — Dibattito: chi decide il futuro della città?
+**Parte A — Intervista a un urbanista sulla pianificazione partecipativa**
+
+> Giornalista: Architetto, che cosa significa davvero «pianificazione partecipativa»? Non è una formula vuota?
+> Urbanista: Tutt'altro. Significa che le decisioni sullo spazio urbano non si prendono a porte chiuse, ma coinvolgono chi quello spazio lo abita ogni giorno. Senza questo passaggio, anche il progetto più elegante resta un corpo estraneo.
+> Giornalista: Eppure molti cittadini diffidano di questi percorsi: li considerano una perdita di tempo.
+> Urbanista: La diffidenza è comprensibile. Per anni la partecipazione è stata una consultazione di facciata, una firma su un progetto già deciso. Chi ha subito questo trattamento smette di crederci.
+> Giornalista: Quindi da dove si comincia?
+> Urbanista: Dall'ascolto dei saperi informali: chi vive in un quartiere conosce orari, conflitti e luoghi dimenticati che nessuna mappa registra. Il nostro compito è tradurre quel sapere in scelte tecniche, non sostituirlo.
+> Giornalista: E quando gli interessi sono inconciliabili?
+> Urbanista: Si decide con regole chiare e tempi certi, dichiarando che cosa è negoziabile e che cosa non lo è. La partecipazione non produce unanimità: produce legittimità.
+
+**Parte B — Conferenza sulla gentrificazione di un quartiere storico**
+
+> «Il quartiere che visitate oggi è il risultato di un processo che gli studiosi chiamano gentrificazione. All'inizio si parla di riqualificazione: case restaurate, strade più sicure, nuovi esercizi commerciali. Poi, lentamente, il quartiere cambia volto e cambia abitanti. Gli affitti salgono, i negozi di vicinato cedono il posto a boutique e caffè alla moda, e le famiglie che ci vivevano da generazioni vengono allontanate verso la periferia. Il punto non è il restauro in sé, che sarebbe un bene: è la distribuzione di ciò che il restauro produce. Quando la plusvalenza creata dalla comunità finisce altrove, la riqualificazione diventa espulsione. La domanda che dovremmo porci non è dunque se un quartiere debba cambiare, ma a beneficio di chi.»
+
+**Parte C — Dibattito: chi decide il futuro della città?**
+
+> A: Il futuro della città dovrebbe deciderlo chi la abita. Chi vive in un quartiere ne conosce i bisogni meglio di qualunque assessore di passaggio.
+> B: D'accordo in linea di principio, ma il ragionamento si inceppa su un dettaglio: chi, esattamente, «abita» la città? I residenti di oggi? E chi ci lavora, chi ci studia, chi ci abiterà fra vent'anni?
+> A: Se aspettiamo di mettere d'accordo tutti, non si decide più nulla. Meglio sbagliare con i cittadini che avere ragione senza di loro.
+> B: È una bella frase, ma può diventare una comoda scusa per rinviare le scelte difficili. E poi nessuno dei presenti pagherà mai il costo di un'opera pubblica: il debito lo pagheranno i loro figli.
+> A: Propongo allora qualcosa di più modesto: assemblee di quartiere vincolanti per i progetti locali, e un referendum per le grandi opere. Non è la perfezione, è un inizio.
+> Moderatore: Insomma, il nodo non è se decidere insieme, ma entro quali limiti e a quali condizioni.
+
+**题（每部分 4 题，共 12 题）**
+
+* P1: 1. Per l'architetto, la pianificazione partecipativa consiste nel… a) consultare i cittadini a progetto già concluso b) affidare le scelte esclusivamente ai tecnici c) coinvolgere chi vive gli spazi nelle decisioni；2. La diffidenza di molti cittadini nasce… a) da esperienze di consultazione soltanto formale b) dalla scarsità di fondi pubblici c) dall'ignoranza delle regole urbanistiche；3. Secondo l'architetto, il sapere degli abitanti… a) è meno affidabile di quello degli esperti b) va tradotto in scelte tecniche c) conta solo nei piccoli comuni；4. Quando gli interessi sono inconciliabili, l'architetto sostiene che… a) si debba rinunciare a decidere b) si debba cercare l'unanimità a ogni costo c) servano regole chiare e tempi certi
+* P2: 5. Secondo il relatore, la gentrificazione comincia con… a) l'abbandono degli edifici storici b) interventi di riqualificazione e restauro c) la costruzione di nuove periferie；6. Il relatore considera il restauro in sé… a) un bene, se il valore prodotto resta nella comunità b) un danno in ogni caso c) un fatto irrilevante per la vita del quartiere；7. Il problema principale, secondo il relatore, è… a) la lentezza dei cantieri b) la mancanza di alloggi popolari c) a beneficio di chi vada il valore prodotto；8. L'espressione «la riqualificazione diventa espulsione» indica che… a) i lavori sono inutili b) il cambiamento giova a chi non vive nel quartiere c) gli abitanti se ne vanno per scelta
+* P3: 9. B obietta ad A che il ragionamento si inceppa quando si tratta di stabilire… a) chi, esattamente, «abita» la città b) chi sono gli assessori competenti c) chi ha diritto di voto；10. Secondo B, la frase di A rischia di diventare… a) un elogio dei tecnici b) un argomento contro i referendum c) una comoda scusa per rinviare le scelte difficili；11. Alla fine A propone… a) l'abolizione delle assemblee di quartiere b) assemblee vincolanti per i progetti locali e un referendum per le grandi opere c) un referendum consultivo per ogni singolo progetto；12. Il moderatore conclude che il nodo è… a) se coinvolgere o meno i cittadini b) ridurre il numero degli assessori c) stabilire entro quali limiti e condizioni si decide insieme
 
 ### 2. Lettura（阅读）⏱ 约 70 分钟 ｜ 3 部分（含句子排序）
 
@@ -877,7 +903,7 @@ J. Possiamo usare i sensori? — 10. Sì, ma nel rispetto della privacy.
 
 ### ✅ C1 答案与评分
 
-**Ascolto/Lettura**：risposte per ciascuna parte (inferenza, tono, ordine frasi).
+* **Ascolto**: P1: 1-c, 2-a, 3-b, 4-c；P2: 5-b, 6-a, 7-c, 8-b；P3: 9-a, 10-c, 11-b, 12-c
 
 **Analisi**：1.che 2.che 3.cui 4.che 5.dove 6.di cui 7.dove 8.che 9.la cui 10.perché 11.quando 12.sebbene 13.al quale 14.dove 15.che 16.poiché 17.ai quali 18.se 19.dove 20.benché 21.fosse 22.sia 23.sono 24.è uscita 25.deve 26.ha 27.siano 28.avrebbe potuto 29.si riunirà 30.È 31.piovesse 32.sono aumentati 33.respinga 34.detto 35.ci saranno 36.è 37.fosse 38.Costruire 39.abbia 40.Nonostante 41.D 42.A 43.C 44.B 45.D 46.C 47.A 48.B 49.C 50.D 51.A 52.C 53.B 54.D 55.A 56.Il piano urbanistico è stato approvato dalla giunta. 57.Le famiglie povere vengono cacciate dalla speculazione edilizia. 58.Il sindaco ha dichiarato che avrebbe costruito case popolari. 59.Si deve tutelare il diritto alla casa. 60.Gli spazi pubblici sono tutelati da una legge. 61.L'urbanista ha affermato che la partecipazione è fondamentale. 62.Il centro sta venendo trasformato dalla gentrificazione. 63.I ceti meno abbienti sono stati esclusi dal dibattito. 64.Gli abitanti hanno detto di volere un parco. 65.La riqualificazione sarà finanziata dal comune.
 
@@ -893,9 +919,34 @@ J. Possiamo usare i sensori? — 10. Sì, ma nel rispetto della privacy.
 
 > 「听力原文（模拟音频文本）」+ 题（抓主旨、态度、推断、ironia/sottintesi）。
 
-* Parte A — Intervista ad alta velocità a una filosofa del diritto alla città.
-* Parte B — Dibattito accademico sul futuro degli spazi pubblici (toni contrastanti).
-* Parte C — Servizio giornalistico con implicazioni politiche.
+**Parte A — Intervista ad alta velocità a una filosofa del diritto alla città**
+
+> Giornalista: Professoressa, «diritto alla città»: formula suggestiva o concetto giuridico?
+> Filosofa: Dipende da chi la pronuncia. Se la pronuncia chi vende spazi, è una suggestione; se la pronuncia chi li abita, è una rivendicazione. Il diritto alla città non è il diritto di stare in un luogo: è il diritto di decidere che cosa quel luogo debba diventare.
+> Giornalista: Esiste però un diritto scritto? Un giudice lo applicherebbe?
+> Filosofa: Esiste come diritto in negativo: nessuno ha il diritto di espellere intere popolazioni dalla loro vita quotidiana per aumentare il valore di un metro quadro. Che poi questo si chiami «sviluppo», «rigenerazione» o «modernità» è soltanto questione di vocabolario pubblico.
+> Giornalista: Non le sembra un utopismo buono per i convegni?
+> Filosofa: Guardi, l'utopia è sempre di qualcun altro: chi beneficia di una decisione la chiama realismo, chi la subisce la chiama utopia. Il compito del filosofo, se serve a qualcosa, è restituire alle parole il loro costo.
+> Giornalista: E il mercato? Non finanzia forse la città di domani?
+> Filosofa: Il mercato finanzia l'edificio, non la città. La città è ciò che accade tra gli edifici, e quel che accade tra gli edifici non è mai stato messo a bilancio.
+
+**Parte B — Dibattito accademico sul futuro degli spazi pubblici**
+
+> A: «Partiamo da una constatazione: gli spazi pubblici non muoiono di disuso, muoiono di progetto. La piazza contemporanea è sorvegliata, asettica, arredata con panchine che non invitano a sedersi. Abbiamo smesso di abitare lo spazio pubblico perché abbiamo smesso di progettarlo per l'imprevisto: ciò che non si prevede, oggi, non si finanzia.»
+> B: «Mi consenta di dissentire, e non per gusto dell'obiezione. Se gli spazi pubblici si svuotano, la causa non è l'eccesso di progetto, ma l'eccesso di individualismo che il progetto si limita a rispecchiare. Pensi ai portici della città storica: nessuno li ha progettati per ospitare la vita sociale, eppure ciò che vi accadeva, nel bene e nel male, era tutto tranne che previsto.»
+> A: «Appunto: nel bene e nel male. Lei romanticizza lo spontaneo come se il lasciar fare non obbedisse a sua volta a delle regole, le stesse che oggi producono la piazza asettica.»
+> B: «E lei attribuisce al progetto cattive intenzioni e all'individuo nessuna. È il vecchio vizio di chi chiede agli edifici di risolverci la vita.»
+> Moderatore: «Se devo riassumere: per A lo spazio pubblico manca di imprevedibilità, per B manca di desiderio condiviso. Nel frattempo, a riempire i vuoti ci pensa il commercio.»
+
+**Parte C — Servizio giornalistico (implicazioni politiche)**
+
+> «Il consiglio comunale ha approvato ieri, con il voto della sola maggioranza, la cessione trentennale a una società privata del parco di Porta Nuova. L'assessore all'Urbanistica parla di un «partenariato virtuoso» che «restituirà ai cittadini uno spazio rimasto troppo a lungo inutilizzato»: curioso, però, che lo spazio fosse inutilizzato quando ospitava il mercato popolare, e che sia diventato tale solo da quando è stato recintato. L'opposizione denuncia un «trasferimento di sovranità»: parole grosse, forse, ma non prive di fondamento, se si pensa che il contratto consente alla società di decidere orari, accessi e persino il tipo di eventi. Resta da capire a chi, esattamente, la città abbia restituito il proprio parco.»
+
+**题（每部分 4 题，共 12 题）**
+
+* P1: 1. Per la filosofa, il diritto alla città consiste nel diritto di… a) abitare in un luogo qualsiasi b) decidere che cosa quel luogo debba diventare c) acquistare immobili nel centro storico；2. L'espressione «diritto in negativo» indica che… a) nessuno può espellere intere popolazioni per aumentare il valore degli immobili b) il diritto non è previsto da alcuna legge c) i giudici si rifiutano di applicarlo；3. La battuta «l'utopia è sempre di qualcun altro» significa che… a) i convegni di urbanistica sono inutili b) gli utopisti sono rari c) chi subisce una decisione la chiama utopia, chi ne beneficia realismo；4. Secondo la filosofa, il mercato… a) costruisce la città di domani b) finanzia l'edificio, non ciò che accade tra gli edifici c) elimina ogni spazio pubblico
+* P2: 5. Per A, lo spazio pubblico contemporaneo… a) è troppo frequentato b) è progettato senza margine per l'imprevisto c) riceve fondi eccessivi；6. Per B, lo svuotamento degli spazi pubblici dipende… a) dall'individualismo che il progetto si limita a rispecchiare b) dall'eccesso di progettazione c) dalla mancanza di fondi；7. Accusando B di «romanticizzare lo spontaneo», A intende dire che B… a) dà ragione al progetto b) propone un compromesso c) idealizza ciò che non è previsto；8. Il moderatore riassume così: ad A manca l'imprevedibilità, a B… a) il desiderio condiviso b) la competenza tecnica c) la memoria storica
+* P3: 9. Il servizio sottolinea che l'assessore definisce «inutilizzato» il parco… a) perché è rimasto chiuso per trent'anni b) benché ospitasse già il mercato popolare c) perché è stato danneggiato；10. L'espressione «trasferimento di sovranità» si riferisce al fatto che… a) la giunta comunale è cambiata b) il mercato popolare è stato spostato altrove c) la società privata potrà decidere orari, accessi e tipo di eventi；11. La frase finale «a chi la città abbia restituito il proprio parco» ha tono… a) entusiasta b) ironico c) burocratico；12. Nel complesso, il servizio insinua che il parco… a) sia stato di fatto consegnato a un privato b) sarà restituito agli abitanti del quartiere c) resterà aperto solo di notte
 
 ### 2. Lettura（阅读）⏱ 约 80 分钟 ｜ testo letterario/giuridico/accademico（含抽象与象征分析）+ 句子排序
 
@@ -1032,7 +1083,7 @@ J. Possiamo usare i sensori? — 10. Sì, ma nel rispetto della privacy.
 
 ### ✅ C2 答案与评分
 
-**Ascolto/Lettura**：risposte con giustificazione (sottintesi, tono, ordinamento).
+* **Ascolto**: P1: 1-b, 2-a, 3-c, 4-b；P2: 5-b, 6-a, 7-c, 8-a；P3: 9-b, 10-c, 11-b, 12-a
 
 **Analisi**：1.Né/né 2.quanto 3.Sebene 4.dove 5.la 6.Ciò 7.bensì 8.è 9.Ove 10.ma 11.Qualora 12.cui 13.Purché 14.tanto 15.Ancorché 16.che 17.Sicché 18.si 19.Non 20.Affinché 21.avrebbe 22.sia 23.Stante 24.si 25.viene 26.fosse 27.Trattandosi 28.è 29.risponda 30.Visti 31.provveda 32.Nonostante 33.cui 34.che 35.ha 36.Essendosi 37.quanto 38.sarebbe 39.Allorché 40.si 41.B 42.C 43.B 44.B 45.C 46.B 47.C 48.B 49.A 50.D 51.B 52.A 53.A 54.B 55.B 56.Il carattere pubblico della piazza è stato cancellato dalla mercificazione. 57.Si deve tutelare il diritto alla città. 58.Il filosofo ha scritto che la città è un bene comune. 59.Gli spazi stanno venendo trasformati dal mercato. 60.Il verde non solo migliora l'aria, ma anche favorisce la socialità. 61.L'assessore ha dichiarato che avrebbe riqualificato la periferia. 62.Si devono rispettare gli spazi pubblici. 63.Il diritto all'abitare può essere tutelato da una legge. 64.Gli abitanti hanno chiesto di partecipare. 65.I più fragili sono esclusi dalla pianificazione.
 

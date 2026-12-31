@@ -588,6 +588,9 @@ def detect_sub_any(txt):
     m = re.search(r'(?:Prova|Parte|Modulo)\s*([1-5])|P([1-5])\b', txt)
     if m:
         return 'P' + (m.group(1) or m.group(2))
+    m = re.search(r'(?:Prova|Parte|Modulo)\s*([A-C])\b', txt)
+    if m:
+        return 'P%d' % (ord(m.group(1)) - 64)
     m = re.search(r'([%s])' % CIRC, txt)
     if m:
         return 'P%d' % (CIRC.index(m.group(1)) + 1)
