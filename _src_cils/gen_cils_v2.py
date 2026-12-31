@@ -1686,7 +1686,10 @@ def render_volume_index(vol_num, theme_zh, theme_it, sub_map):
         cards.append('<a class="card" href="%s.html"><span class="lvl">%s</span>'
                      '<div class="nm">%s</div><div class="sb">%s</div></a>' % (
                          code, code, LEVEL_NAMES[code], esc(sub)))
-    sub_line = ' · '.join(x for x in (theme_it, theme_zh) if x)
+    mz = re.match(r'^([^\w\s]+)\s*(.*)$', theme_zh or '')
+    zh_body = mz.group(2) if mz else (theme_zh or '')
+    emo = mz.group(1) if mz else VOL_EMOJI.get(vol_num, '')
+    sub_line = ' '.join(x for x in (emo, ' · '.join(x for x in (theme_it, zh_body) if x)) if x)
     return ('<!DOCTYPE html><html lang="it"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width, initial-scale=1">'
             '<title>CILS 模拟题库 · 第%d卷（A1–C2）</title><style>%s</style></head><body>'
@@ -1701,10 +1704,16 @@ def render_volume_index(vol_num, theme_zh, theme_it, sub_map):
                 vol_num, CILS_CSS, vol_num, esc(sub_line), esc(theme_zh), '\n'.join(cards)))
 
 
+VOL_EMOJI = {1: '🌍', 2: '👨‍👩‍👧‍👦', 3: '🏙️', 4: '🎓', 5: '🎭'}
+
+
 def render_hub(meta):
     """CILS 导航页：与 CELI 导航页同版式，5 张卷卡片。"""
     cards = []
     for vn, tz, ti in meta:
+        emo = VOL_EMOJI.get(vn, '')
+        if emo and not re.match(r'^[^\w\s]', tz):
+            tz = emo + ' ' + tz
         cards.append('<a class="vol" href="CILS_Vol%d_esami/index.html"><span class="vno">Vol.%d</span>'
                      '<div class="vt">%s</div><div class="vs">%s</div><div class="vgo">进入 →</div></a>' % (
                          vn, vn, esc(tz), esc(ti)))
