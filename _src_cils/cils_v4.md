@@ -21,7 +21,9 @@
 
 ### 听力原文（模拟音频文本）
 
-**Dialogo 1 — A scuola**A: Ciao Marco! Andiamo a scuola?
+**Dialogo 1 — A scuola**
+
+A: Ciao Marco! Andiamo a scuola?
 
 B: Sì, vado a scuola in bicicletta. E tu?
 
@@ -29,7 +31,9 @@ A: Io vado a scuola a piedi. Che materia hai oggi?
 
 B: Oggi ho italiano e matematica. La mia materia preferita è italiano.
 
-**Dialogo 2 — La maestra**A: Chi è la tua maestra di italiano?
+**Dialogo 2 — La maestra**
+
+A: Chi è la tua maestra di italiano?
 
 B: La mia maestra si chiama Anna. È molto simpatica.
 
@@ -37,7 +41,9 @@ A: È giovane?
 
 B: No, non è giovane, ma è una brava insegnante.
 
-**Dialogo 3 — L'orario**A: A che ora finisce la scuola?
+**Dialogo 3 — L'orario**
+
+A: A che ora finisce la scuola?
 
 B: La scuola finisce alle quattro. Poi vado a casa e faccio i compiti.
 
@@ -69,31 +75,21 @@ A) Alle tre  B) Alle quattro  C) Alle cinque
 
 ### Testo 1 — Avviso della scuola
 
-> **AVVISO**La scuola "Dante" è chiusa lunedì. Le lezioni ricominciano martedì alle 8:00. La mensa è aperta.
+> La scuola "Dante" è chiusa lunedì. Le lezioni ricominciano martedì alle 8:00. La mensa è aperta.
 
-6. Quando ricominciano le lezioni?
+6. Quando ricominciano le lezioni?  A) Lunedì  B) Martedì  C) Mercoledì
 
-A) Lunedì  B) Martedì  C) Mercoledì
-
-7. La mensa è aperta lunedì.
-
-☐ Vero  ☐ Falso
+7. La mensa è aperta lunedì.  ☐ Vero  ☐ Falso
 
 ### Testo 2 — Una cartolina
 
 > Ciao mamma! Sono a scuola e sto bene. I miei insegnanti sono gentili. Studio italiano e disegno. Un bacio, Giulia.
 
-8. Cosa studia Giulia?
+8. Cosa studia Giulia?  A) Matematica e scienze  B) Italiano e disegno  C) Musica e inglese
 
-A) Matematica e scienze  B) Italiano e disegno  C) Musica e inglese
+9. Come sono gli insegnanti di Giulia?  A) Severi  B) Gentili  C) Stanchi
 
-9. Come sono gli insegnanti di Giulia?
-
-A) Severi  B) Gentili  C) Stanchi
-
-10. Giulia sta bene a scuola.
-
-☐ Vero  ☐ Falso
+10. Giulia sta bene a scuola.  ☐ Vero  ☐ Falso
 
 ## 3. Analisi delle strutture di accoglienza（语法）— 30 分钟
 
@@ -203,7 +199,9 @@ Scrivi 2–3 frasi alla tua maestra o a un'amica per parlare della scuola (30–
 
 ### 听力原文（模拟音频文本）
 
-**Prova 1 — 6 brevi dialoghi**_D1._ A: Vuoi imparare l'italiano? B: Sì, comincio un corso lunedì.
+**Prova 1 — 6 brevi dialoghi**
+
+_D1._ A: Vuoi imparare l'italiano? B: Sì, comincio un corso lunedì.
 
 _D2._ A: Dove studi? B: Alla scuola serale, vicino a casa.
 
@@ -215,7 +213,9 @@ _D5._ A: Chi è il tuo insegnante? B: Il professore Rossi, è molto paziente.
 
 _D6._ A: Studi anche a casa? B: Sì, leggo e ascolto canzoni in italiano.
 
-**Prova 2 — Dialogo lungo (al corso serale)**&#x41;: Buonasera, sono Marco. Mi sono iscritto al corso serale di italiano.
+**Prova 2 — Dialogo lungo (al corso serale)**
+
+A: Buonasera, sono Marco. Mi sono iscritto al corso serale di italiano.
 
 B: Benvenuto! Io sono la segretaria. Il corso inizia domani alle 19:00.
 
@@ -244,7 +244,9 @@ A: Grazie, non vedo l'ora di cominciare!
 5. Chi è l'insegnante in D5?  A) Professoressa Bianchi  B) Professore Rossi  C) Un amico
 6. Cosa fa a casa in D6?  A) Guarda la TV  B) Legge e ascolta canzoni  C) Dorme
 
-**Prova 2（6 题）**&#x37;. A che ora inizia il corso?  A) 18:00  B) 19:00  C) 21:00
+**Prova 2（6 题）**
+
+7. A che ora inizia il corso?  A) 18:00  B) 19:00  C) 21:00
 
 8\. Quante sere a settimana?  A) Due  B) Tre  C) Quattro
 
@@ -271,25 +273,33 @@ A: Grazie, non vedo l'ora di cominciare!
 
 ### Prova 2 — 4 microtesti, ciascuno 3 affermazioni (Vero/Falso)
 
-_T1. "Il corso è gratuito per i residenti."_&#x31;7. Il corso costa per tutti.  ☐ Vero ☐ Falso
+_T1. "Il corso è gratuito per i residenti."_
+
+17. Il corso costa per tutti.  ☐ Vero ☐ Falso
 
 18\. I residenti non pagano.  ☐ Vero ☐ Falso
 
 19\. Il corso è solo per stranieri.  ☐ Vero ☐ Falso
 
-_T2. "Le lezioni sono il lunedì e il mercoledì, dalle 20:00."_&#x32;0. Si studia di lunedì.  ☐ Vero ☐ Falso
+_T2. "Le lezioni sono il lunedì e il mercoledì, dalle 20:00."_
+
+20. Si studia di lunedì.  ☐ Vero ☐ Falso
 
 21\. Le lezioni finiscono alle 21:00.  ☐ Vero ☐ Falso
 
 22\. Si studia anche di venerdì.  ☐ Vero ☐ Falso
 
-_T3. "Ho comprato un libro di esercizi e lo uso ogni giorno."_&#x32;3. L'autore ha un libro di esercizi.  ☐ Vero ☐ Falso
+_T3. "Ho comprato un libro di esercizi e lo uso ogni giorno."_
+
+23. L'autore ha un libro di esercizi.  ☐ Vero ☐ Falso
 
 24\. Usa il libro raramente.  ☐ Vero ☐ Falso
 
 25\. Il libro è solo per la grammatica.  ☐ Vero ☐ Falso
 
-_T4. "La mia insegnante parla lentamente e ci corregge con gentilezza."_&#x32;6. L'insegnante parla piano.  ☐ Vero ☐ Falso
+_T4. "La mia insegnante parla lentamente e ci corregge con gentilezza."_
+
+26. L'insegnante parla piano.  ☐ Vero ☐ Falso
 
 27\. Corregge gli errori con rabbia.  ☐ Vero ☐ Falso
 
@@ -297,11 +307,21 @@ _T4. "La mia insegnante parla lentamente e ci corregge con gentilezza."_&#x32;6.
 
 ### Prova 3 — 4 testi + 8 descrizioni (abbinamenti)
 
-_Testi_: A) Corso di cucina in italiano · B) Corso di conversazione · C) Preparazione esame CILS · D) Italiano per bambini
+Testi (4 corsi):
 
-_Descrizioni_: 29.Impara l'italiano cucinando. 30.Parla solo con compagni. 31.Studia per certificazione. 32.Lezione per i più piccoli. 33.Ricette e vocabolario. 34.Nessuna grammatica. 35.Esame ufficiale. 36.Giochi e filastrocche.
+A) Corso di cucina in italiano
+B) Corso di conversazione
+C) Preparazione esame CILS
+D) Italiano per bambini
 
-→ Abbina: A=\_\_\_ B=\_\_\_ C=\_\_\_ D=\_\_\_
+29. Impara l'italiano cucinando. — a) Corso di cucina in italiano
+30. Parla solo con compagni. — b) Corso di conversazione
+31. Studia per certificazione. — c) Preparazione esame CILS
+32. Lezione per i più piccoli. — d) Italiano per bambini
+33. Ricette e vocabolario. — a) Corso di cucina in italiano
+34. Nessuna grammatica. — b) Corso di conversazione
+35. Esame ufficiale. — c) Preparazione esame CILS
+36. Giochi e filastrocche. — d) Italiano per bambini
 
 ## 3. Analisi（语法）— 40 分钟
 
@@ -374,7 +394,7 @@ Descrivi l'immagine di una classe serale (adulti a un banco, lavagna, insegnante
 * **Lettura**：
   * Prova1：13.B 14.A 15.A 16.B
   * Prova2：17.Falso 18.Vero 19.Falso 20.Vero 21.Vero 22.Falso 23.Vero 24.Falso 25.Falso 26.Vero 27.Falso 28.Vero
-  * Prova3：A=29,33 B=30,34 C=31,35 D=32,36
+  * Prova3：29-A 30-B 31-C 32-D 33-A 34-B 35-C 36-D
 * **Analisi**：
   * Prova1：1.studentesse 2.corso 3.lezioni 4.insegnante 5.libri 6.parole 7.amica 8.compiti 9.scuola 10.serate
   * Prova2：11.sono andato/a 12.studiavo 13.ha finito 14.abbiamo frequentato 15.spiegava 16.hai imparato 17.ha iniziato 18.leggevo 19.hanno fatto 20.siamo stati
@@ -394,7 +414,9 @@ Descrivi l'immagine di una classe serale (adulti a un banco, lavagna, insegnante
 
 ### 听力原文（模拟音频文本）
 
-**Prova 1 — 7 brevi dialoghi (università e lavoro)**_D1._ A: Hai trovato lavoro dopo la laurea? B: Sì, lavoro in una banca da giugno.
+**Prova 1 — 7 brevi dialoghi (università e lavoro)**
+
+_D1._ A: Hai trovato lavoro dopo la laurea? B: Sì, lavoro in una banca da giugno.
 
 _D2._ A: Fai lo stage? B: Sì, in un ufficio marketing, è non retribuito.
 
@@ -408,7 +430,9 @@ _D6._ A: Il tuo capo è severo? B: No, è comprensivo e flessibile.
 
 _D7._ A: Che CV hai? B: Ho la laurea e due lingue, cerco un impiego internazionale.
 
-**Prova 2 — Dialogo lungo (colloquio di lavoro)**&#x41;: Buongiorno, sono Luca, mi sono laureato in ingegneria.
+**Prova 2 — Dialogo lungo (colloquio di lavoro)**
+
+A: Buongiorno, sono Luca, mi sono laureato in ingegneria.
 
 B: Piacere, abbiamo ricevuto il Suo CV. Parla lingue straniere?
 
@@ -422,7 +446,9 @@ B: Sì, due giorni a settimana da casa.
 
 A: Perfetto, accetto volentieri l'offerta!
 
-**Prova 3 — Testo lungo (conferenza breve: studiare all'estero)**&#x4C;o studio all'estero è un'opportunità che cambia la vita. Prima di partire, bisogna scegliere la destinazione e preparare i documenti. Durante il soggiorno si impara una lingua e si conoscono culture diverse. Gli studenti tornano più indipendenti e con un CV migliore. Tuttavia, il costo della vita può essere alto e la lontananza dalla famiglia è difficile. Le borse di studio aiutano chi non ha soldi. Alla fine, l'esperienza vale sempre la pena.
+**Prova 3 — Testo lungo (conferenza breve: studiare all'estero)**
+
+Lo studio all'estero è un'opportunità che cambia la vita. Prima di partire, bisogna scegliere la destinazione e preparare i documenti. Durante il soggiorno si impara una lingua e si conoscono culture diverse. Gli studenti tornano più indipendenti e con un CV migliore. Tuttavia, il costo della vita può essere alto e la lontananza dalla famiglia è difficile. Le borse di studio aiutano chi non ha soldi. Alla fine, l'esperienza vale sempre la pena.
 
 ### 理解题
 
@@ -436,7 +462,9 @@ A: Perfetto, accetto volentieri l'offerta!
 6. Com'è il capo in D6?  A) Severo  B) Comprensivo  C) Assente
 7. Cosa cerca B in D7?  A) Un impiego internazionale  B) Una borsa  C) Un corso
 
-**Prova 2（7 题）**&#x38;. Luca si è laureato in…  A) Economia  B) Ingegneria  C) Lingue
+**Prova 2（7 题）**
+
+8. Luca si è laureato in…  A) Economia  B) Ingegneria  C) Lingue
 
 9\. Quante lingue parla?  A) Una  B) Due  C) Tre
 
@@ -450,7 +478,9 @@ A: Perfetto, accetto volentieri l'offerta!
 
 14\. La posizione è…  A) Part-time  B) Full-time  C) Stage
 
-**Prova 3 — Vero / Falso (12 题)**&#x31;5. Lo studio all'estero cambia la vita.  ☐ Vero ☐ Falso
+**Prova 3 — Vero / Falso (12 题)**
+
+15. Lo studio all'estero cambia la vita.  ☐ Vero ☐ Falso
 
 16\. Prima di partire non serve preparare documenti.  ☐ Vero ☐ Falso
 
@@ -530,9 +560,20 @@ _T. Annuncio:_ "Cerchiamo stagista in comunicazione. Inglese obbligatorio, tedes
 
 ### Prova 3 — Ordina 11 frasi (testo coerente)
 
-Frasi (da riordinare): a)Dopo la laurea, Marco cercava lavoro. b)Ha inviato il CV a dieci aziende. c)Una banca lo ha chiamato per un colloquio. d)Si è preparato bene sulle domande. e)Il colloquio è andato bene. f)Gli hanno offerto un contratto. g)Ha accettato con gioia. h)Ora lavora a Milano. i)Ogni giorno impara cose nuove. j)È contento della sua scelta. k)Consiglia a tutti di fare stage.
+A. Ha inviato il CV a dieci aziende.
+B. Si è preparato bene sulle domande.
+C. È contento della sua scelta.
+D. Ha accettato con gioia.
+E. Ogni giorno impara cose nuove.
+F. Gli hanno offerto un contratto.
+G. Una banca lo ha chiamato per un colloquio.
+H. Ora lavora a Milano.
+I. Dopo la laurea, Marco cercava lavoro.
+J. Consiglia a tutti di fare stage.
+K. Il colloquio è andato bene.
 
-→ Ordine: \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_
+> ✅ Ordine corretto: I A G B K F D H E C J
+
 
 ## 3. Analisi delle strutture（语法）— 60 分钟 · 4 部分
 
@@ -675,7 +716,7 @@ D) Parla dei pro e contro del lavorare mentre si studia.
 ## ✅ B1 答案与评分
 
 * **Ascolto**：1.A 2.B 3.B 4.B 5.B 6.B 7.A 8.B 9.B 10.A 11.B 12.B 13.A 14.B | VF: 15.V 16.F 17.V 18.F 19.V 20.F 21.F 22.V 23.F 24.F 25.V 26.V
-* **Lettura**：27.B 28.B 29.B 30.B 31.A 32.B 33.B | VF: 34.V 35.F 36.F 37.F 38.V 39.V 40.F 41.F 42.V 43.V 44.F 45.V 46.F 47.F | Ordine: a→b→c→d→e→f→g→h→i→j→k
+* **Lettura**：27.B 28.B 29.B 30.B 31.A 32.B 33.B | VF: 34.V 35.F 36.F 37.F 38.V 39.V 40.F 41.F 42.V 43.V 44.F 45.V 46.F 47.F | Ordine: I→A→G→B→K→F→D→H→E→C→J
 * **Analisi**：
   * Prova1：1.lo 2.da 3.con 4.migliore 5.nessun 6.ci 7.a 8.di 9.questo 10.insieme a 11.di 12.in 13.ti 14.un 15.che 16.ne 17.questi 18.per 19.con 20.lo
   * Prova2：21.cercavo 22.andrò 23.studi 24.ho inviato 25.lavoro 26.trovi 27.leggevo 28.avessero offerto / offrissero 29.Fare 30.posso 31.mi laureerò 32.conseguo / conseguirò 33.siano 34.avendo finito / finito 35.avrei superato 36.prendo 37.aiutassi 38.Partire 39.scrivendo 40.mi chiami
@@ -696,7 +737,9 @@ D) Parla dei pro e contro del lavorare mentre si studia.
 
 ### 听力原文（模拟音频文本）
 
-**Prova 1 — 7 brevi dialoghi (competenze del futuro)**_D1._ A: Cosa conta di più domani? B: Il pensiero critico e la creatività, non solo il calcolo.
+**Prova 1 — 7 brevi dialoghi (competenze del futuro)**
+
+_D1._ A: Cosa conta di più domani? B: Il pensiero critico e la creatività, non solo il calcolo.
 
 _D2._ A: L'IA sostituirà i lavori? B: Alcuni sì, ma creerà nuove professioni.
 
@@ -710,7 +753,9 @@ _D6._ A: Meglio laurea o ITS? B: Dipende: l'ITS forma subito per il mestiere.
 
 _D7._ A: Come restare aggiornati? B: Corsi brevi, micro-credential e progetti reali.
 
-**Prova 2 — Intervista (formazione professionale)**&#x47;: Benvenuti. Oggi con noi c'è Sofia, direttrice di un centro di formazione professionale.
+**Prova 2 — Intervista (formazione professionale)**
+
+G: Benvenuti. Oggi con noi c'è Sofia, direttrice di un centro di formazione professionale.
 
 S: Grazie. Il nostro istituto offre percorsi di due anni per elettricisti, cuochi e operatori turistici.
 
@@ -726,7 +771,9 @@ G: Un consiglio per i giovani?
 
 S: Non aver paura della formazione continua: il mestiere si impara, poi si aggiorna sempre.
 
-**Prova 3 — Monologo (le competenze del 2030)**&#x4C;e previsioni indicano che entro il 2030 metà delle competenze attuali sarà obsoleta. Non spariranno solo i mestieri ripetitivi: cambierà il modo di lavorare. Resilienza e apprendimento autonomo diventeranno essenziali. La formazione professionale, se aggiornata, può colmare il divario tra scuola e impresa. Tuttavia, serve una strategia pubblica: lasciare tutto al mercato non basta. Le micro-qualifiche aiutano chi è già occupato a cambiare rotta. In conclusione, chi impara per tutta la vita avrà più sicurezza.
+**Prova 3 — Monologo (le competenze del 2030)**
+
+Le previsioni indicano che entro il 2030 metà delle competenze attuali sarà obsoleta. Non spariranno solo i mestieri ripetitivi: cambierà il modo di lavorare. Resilienza e apprendimento autonomo diventeranno essenziali. La formazione professionale, se aggiornata, può colmare il divario tra scuola e impresa. Tuttavia, serve una strategia pubblica: lasciare tutto al mercato non basta. Le micro-qualifiche aiutano chi è già occupato a cambiare rotta. In conclusione, chi impara per tutta la vita avrà più sicurezza.
 
 ### 理解题
 
@@ -740,7 +787,9 @@ S: Non aver paura della formazione continua: il mestiere si impara, poi si aggio
 6. L'ITS (D6)…  A) è lento  B) forma subito per il mestiere  C) è solo teorico  D) dura 5 anni
 7. Come aggiornarsi (D7)?  A) Solo all'università  B) Corsi brevi e progetti reali  C) Mai  D) Solo leggendo
 
-**Prova 2（7 题，四选一）**&#x38;. Che tipo di percorsi offre l'istituto?  A) Solo lauree  B) Due anni professionali  C) Dottorati  D) Nessuno
+**Prova 2（7 题，四选一）**
+
+8. Che tipo di percorsi offre l'istituto?  A) Solo lauree  B) Due anni professionali  C) Dottorati  D) Nessuno
 
 9\. Quali mestieri?  A) Avvocati  B) Elettricisti, cuochi, turismo  C) Medici  D) Insegnanti
 
@@ -754,7 +803,9 @@ S: Non aver paura della formazione continua: il mestiere si impara, poi si aggio
 
 14\. La formazione è…  A) statica  B) da aggiornare sempre  C) breve  D) inutile
 
-**Prova 3 — Vero / Falso (12 题)**&#x31;5. Metà delle competenze attuali sarà obsoleta nel 2030.  ☐ Vero ☐ Falso
+**Prova 3 — Vero / Falso (12 题)**
+
+15. Metà delle competenze attuali sarà obsoleta nel 2030.  ☐ Vero ☐ Falso
 
 16\. Spariranno solo i mestieri ripetitivi.  ☐ Vero ☐ Falso
 
@@ -798,7 +849,9 @@ S: Non aver paura della formazione continua: il mestiere si impara, poi si aggio
 
 ### Prova 2 — Testi pratici + Vero/Falso (14 题)
 
-_T1. Bando corso ITS "Tecnico digitale" (12 mesi, 60% stage, iscrizione 500€, borse per merito)._&#x33;4. Il corso dura 12 mesi.  ☐ Vero ☐ Falso
+_T1. Bando corso ITS "Tecnico digitale" (12 mesi, 60% stage, iscrizione 500€, borse per merito)._
+
+34. Il corso dura 12 mesi.  ☐ Vero ☐ Falso
 
 35\. Niente stage.  ☐ Vero ☐ Falso
 
@@ -836,9 +889,20 @@ _T5. Annuncio:_ "Cerchiamo formatore in soft skill. Richevsti: laurea, 3 anni es
 
 ### Prova 3 — Ordina 11 frasi
 
-a)Il mondo cambia rapidamente. b)Le competenze di ieri non bastano. c)Servono corsi di aggiornamento. d)Le aziende investono nella formazione. e)I dipendenti diventano più flessibili. f)Chi apprende resta occupabile. g)La formazione va fatta in azienda e online. h)Le soft skill contano quanto quelle tecniche. i)Lo Stato deve sostenere i costi. j)Senza formazione il divario cresce. k)Il futuro premia chi impara.
+A. I dipendenti diventano più flessibili.
+B. Servono corsi di aggiornamento.
+C. Le competenze di ieri non bastano.
+D. Il mondo cambia rapidamente.
+E. Senza formazione il divario cresce.
+F. Le aziende investono nella formazione.
+G. Chi apprende resta occupabile.
+H. Il futuro premia chi impara.
+I. La formazione va fatta in azienda e online.
+J. Le soft skill contano quanto quelle tecniche.
+K. Lo Stato deve sostenere i costi.
 
-→ Ordine: \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_
+> ✅ Ordine corretto: D C B F A G I J K E H
+
 
 ## 3. Analisi delle strutture（语法）— 60 分钟 · 4 部分
 
@@ -979,7 +1043,7 @@ D) (📊 immagine: grafico "competenze obsolete 2030") Commenta il grafico e tra
 ## ✅ B2 答案与评分
 
 * **Ascolto**：1.B 2.B 3.B 4.B 5.B 6.B 7.B 8.B 9.B 10.B 11.B 12.B 13.B 14.B | VF: 15.V 16.F (cambia anche il modo di lavorare) 17.V 18.F 19.F 20.V 21.F 22.V 23.F 24.V 25.V 26.F (2030)
-* **Lettura**：27.B 28.B 29.B 30.A 31.B 32.B 33.B | VF: 34.V 35.F 36.V 37.V 38.V 39.F 40.F 41.F 42.V 43.V 44.V 45.V 46.F 47.V | Ordine: a→b→c→d→e→f→g→h→i→j→k
+* **Lettura**：27.B 28.B 29.B 30.A 31.B 32.B 33.B | VF: 34.V 35.F 36.V 37.V 38.V 39.F 40.F 41.F 42.V 43.V 44.V 45.V 46.F 47.V | Ordine: D→C→B→F→A→G→I→J→K→E→H
 * **Analisi**：
   * Prova1：1.Le 2.si 3.più 4.alcun 5.con 6.loro 7.nuovo 8.su 9.Pochi 10.insieme 11.nuove 12.ci 13.molta 14.della 15.Quel 16.mi 17.di 18.questi 19.di 20.con
   * Prova2：11.investissi 12.ottenga 13.farò 14.ho partecipato 15.cerco / cerchiamo 16.si iscriverebbe 17.si formino 18.fosse 19.Sono riuscito/a 20.posso 21.volessi 22.partano 23.studi 24.Essere 25.conseguirai / consegu 26.andassi / andasse 27.deciso 28.capito 29.proponga 30.Continuare
@@ -1000,13 +1064,19 @@ D) (📊 immagine: grafico "competenze obsolete 2030") Commenta il grafico e tra
 
 ### 听力原文（模拟音频文本）
 
-**Parte 1 — Conferenza: la riforma dell'istruzione**La riforma in discussione punta a ridisegnare i cicli scolastici e a introdurre più autonomia degli istituti. I sostenitori parlano di maggiore flessibilità e di curricula vicini al mondo del lavoro; i critici temono disuguaglianze tra territori ricchi e poveri. Il punto centrale resta però un altro: la scuola deve tornare a essere luogo di cittadinanza, non solo di selezione.
+**Parte 1 — Conferenza: la riforma dell'istruzione**
 
-**Parte 2 — Intervista: inclusione scolastica**G: L'inclusione è davvero realtà?
+La riforma in discussione punta a ridisegnare i cicli scolastici e a introdurre più autonomia degli istituti. I sostenitori parlano di maggiore flessibilità e di curricula vicini al mondo del lavoro; i critici temono disuguaglianze tra territori ricchi e poveri. Il punto centrale resta però un altro: la scuola deve tornare a essere luogo di cittadinanza, non solo di selezione.
+
+**Parte 2 — Intervista: inclusione scolastica**
+
+G: L'inclusione è davvero realtà?
 
 S: Dipende. La normativa è avanzata: ogni alunno con disabilità ha un piano individuale e un insegnante di sostegno. Ma la qualità varia. Dove mancano risorse, l'inclusione resta formale. Serve formazione specifica e tempo per i collegiali.
 
-**Parte 3 — Tavola rotonda: autonomia e equità**A: L'autonomia premia chi sa progettare. B: Vero, ma senza perequazione lo diventa un privilegio geografico. C: Occorre un'agenzia nazionale che monitori gli esiti.
+**Parte 3 — Tavola rotonda: autonomia e equità**
+
+A: L'autonomia premia chi sa progettare. B: Vero, ma senza perequazione lo diventa un privilegio geografico. C: Occorre un'agenzia nazionale che monitori gli esiti.
 
 ### 理解题
 
@@ -1017,7 +1087,9 @@ S: Dipende. La normativa è avanzata: ogni alunno con disabilità ha un piano in
 3. Il punto centrale per il relatore è…  A) selezione  B) cittadinanza  C) sport  D) viaggi
 4. I curricula devono essere…  A) lontani dal lavoro  B) vicini al mondo del lavoro  C) vecchi  D) brevi
 
-**Parte 2（4 题）**&#x35;. La normativa sull'inclusione è…  A) arretrata  B) avanzata  C) inesistente  D) severa
+**Parte 2（4 题）**
+
+5. La normativa sull'inclusione è…  A) arretrata  B) avanzata  C) inesistente  D) severa
 
 6\. Cosa ha ogni alunno con disabilità?  A) Un piano individuale  B) Niente  C) Una borsa  D) Un computer
 
@@ -1025,7 +1097,9 @@ S: Dipende. La normativa è avanzata: ogni alunno con disabilità ha un piano in
 
 8\. Cosa serve secondo l'intervistata?  A) Meno tempo  B) Formazione specifica e tempo  C) Niente  D) Più esami
 
-**Parte 3（4 题）**&#x39;. Chi premia l'autonomia?  A) I deboli  B) Chi sa progettare  C) Nessuno  D) I ricchi soli
+**Parte 3（4 题）**
+
+9. Chi premia l'autonomia?  A) I deboli  B) Chi sa progettare  C) Nessuno  D) I ricchi soli
 
 10\. Senza perequazione, l'autonomia diventa…  A) giusta  B) privilegio geografico  C) inutile  D) obbligatoria
 
@@ -1061,9 +1135,20 @@ _Testo:_ "La 'buona scuola' delle riforme recenti ha moltiplicato i documenti ma
 
 ### Parte 3 — Ordina 11 frasi (saggio coerente)
 
-a)La scuola è una delle istituzioni più discusse. b)Ogni decennio propone una riforma. c)Spesso si cambia la struttura, non la sostanza. d)L'inclusione resta il vero nodo. e)Gli alunni fragili pagano l'assenza di risorse. f)Servirebbe continuità, non sole annunci. g)Gli insegnanti chiedono formazione. h)Le famiglie vogliono equità. i)Il territorio decide molto. j)Senza equità, la riforma fallisce. k)La cittadinanza si costruisce in classe.
+A. Ogni decennio propone una riforma.
+B. Gli insegnanti chiedono formazione.
+C. L'inclusione resta il vero nodo.
+D. Servirebbe continuità, non sole annunci.
+E. Spesso si cambia la struttura, non la sostanza.
+F. Gli alunni fragili pagano l'assenza di risorse.
+G. Senza equità, la riforma fallisce.
+H. Le famiglie vogliono equità.
+I. Il territorio decide molto.
+J. La cittadinanza si costruisce in classe.
+K. La scuola è una delle istituzioni più discusse.
 
-→ Ordine: \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_
+> ✅ Ordine corretto: K A E C F D B H I G J
+
 
 ## 3. Analisi delle strutture（语法）— 75 分钟 · 4 部分（更难）
 
@@ -1156,7 +1241,7 @@ Esprimi la tua posizione e proponi 2–3 misure concrete perché l'inclusione pa
 ## ✅ C1 答案与评分
 
 * **Ascolto**：1.B 2.B 3.B 4.B 5.B 6.A 7.B 8.B 9.B 10.B 11.A 12.B
-* **Lettura**：13.B 14.B 15.B 16.B 17.B | 18.V 19.F 20.V 21.F | Ordine: a→b→c→d→e→f→g→h→i→j→k
+* **Lettura**：13.B 14.B 15.B 16.B 17.B | 18.V 19.F 20.V 21.F | Ordine: K→A→E→C→F→D→B→H→I→G→J
 * **Analisi**：
   * Prova1：1.il cui 2.cui 3.dove 4.finché 5.Benché / Sebbene 6.al quale 7.per cui 8.donde 9.affinché 10.Ove / Dove 11.con cui 12.in cui 13.Poiché 14.a cui 15.che 16.da 17.Prima che 18.il cui 19.per cui 20.Qualora
   * Prova2：21.fosse 22.potrebbe 23.scarseggiano 24.rimangono 25.intervenga 26.studia 27.serve 28.Avere 29.significa 30.crediamo 31.chiedono 32.c'è 33.resta 34.Essere 35.vuole 36.Ridurre 37.speriamo 38.Affrontare 39.hanno 40.Costruire
@@ -1177,15 +1262,17 @@ Esprimi la tua posizione e proponi 2–3 misure concrete perché l'inclusione pa
 
 ### 听力原文（模拟音频文本）
 
-**Conferenza-accademica: sapere e potere**"Non illudiamoci: la scuola non è mai stata un territorio neutro. Ogni pedagogia incarna, esplicitamente o meno, un equilibrio di forze. Il sapere che viene trasmesso è già una selezione; ciò che si tace è altrettanto decisivo di ciò che si enuncia. Chi detiene l'autorità curricolare disegna i confini dell'immaginabile. E tuttavia — ed è qui la posta in gioco — una società che delega interamente al mercato la produzione dei saperi finisce per impoverire la propria sovranità critica. La vera emancipazione non consiste nell'accumulare nozioni, bensì nel guadagnare la capacità di interrogare le premesse stesse del discorso dominante."
+**Conferenza-accademica: sapere e potere**
+
+"Non illudiamoci: la scuola non è mai stata un territorio neutro. Ogni pedagogia incarna, esplicitamente o meno, un equilibrio di forze. Il sapere che viene trasmesso è già una selezione; ciò che si tace è altrettanto decisivo di ciò che si enuncia. Chi detiene l'autorità curricolare disegna i confini dell'immaginabile. E tuttavia — ed è qui la posta in gioco — una società che delega interamente al mercato la produzione dei saperi finisce per impoverire la propria sovranità critica. La vera emancipazione non consiste nell'accumulare nozioni, bensì nel guadagnare la capacità di interrogare le premesse stesse del discorso dominante."
 
 ### 理解题（含 inferenza / sottinteso）
 
 1. La scuola, per l'autore, è…  A) neutrale  B) territorio di rapporti di forza  C) inutile  D) privat 2. Cosa conta quanto ciò che si dice?  A) Il silenzio su certi temi  B) I voti  C) La moda  D) Lo sport
-2. Chi disegna "i confini dell'immaginabile"?  A) Gli studenti  B) L'autorità curricolare  C) Il mercato solo  D) Nessuno
-3. Delegare al mercato i saperi porta a…  A) più sovranità  B) impoverimento critico  C) uguaglianza  D) libertà
-4. L'emancipazione vera è…  A) accumulare nozioni  B) interrogare le premesse  C) obbedire  D) competere
-5. Tono del brano:  A) divulgativo  B) accademico-critico  C) ironico leggero  D) pubblicitario
+3. Chi disegna "i confini dell'immaginabile"?  A) Gli studenti  B) L'autorità curricolare  C) Il mercato solo  D) Nessuno
+4. Delegare al mercato i saperi porta a…  A) più sovranità  B) impoverimento critico  C) uguaglianza  D) libertà
+5. L'emancipazione vera è…  A) accumulare nozioni  B) interrogare le premesse  C) obbedire  D) competere
+6. Tono del brano:  A) divulgativo  B) accademico-critico  C) ironico leggero  D) pubblicitario
 
 ## 2. Lettura（阅读）— 80 分钟
 
@@ -1206,9 +1293,20 @@ Esprimi la tua posizione e proponi 2–3 misure concrete perché l'inclusione pa
 
 ### Prova — Ordina 11 frasi (saggio astratto)
 
-a)Il sapere è da sempre intrecciato al potere. b)Ogni società decide cosa tramandare. c)Ciò che si esclude plasma quanto si afferma. d)La scuola legittima certe forme di sapere. e)Altre vengono relegate ai margini. f)Chi nomina il mondo ne orienta il destino. g)Il linguaggio è la sede prima del comando. h)Resistere all'ovvio è atto di libertà. i)Educare è dunque anche decostruire. j)La critica è la forma alta della cittadinanza. k)Senza memoria critica, il potere si fa invisibile.
+A. Ciò che si esclude plasma quanto si afferma.
+B. La scuola legittima certe forme di sapere.
+C. Il linguaggio è la sede prima del comando.
+D. Senza memoria critica, il potere si fa invisibile.
+E. Educare è dunque anche decostruire.
+F. Chi nomina il mondo ne orienta il destino.
+G. Altre vengono relegate ai margini.
+H. Ogni società decide cosa tramandare.
+I. Il sapere è da sempre intrecciato al potere.
+J. La critica è la forma alta della cittadinanza.
+K. Resistere all'ovvio è atto di libertà.
 
-→ Ordine: \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_ → \_\_\_\_\_\_
+> ✅ Ordine corretto: I H A B G F C K E J D
+
 
 ## 3. Analisi delle strutture（语法）— 90 分钟
 
@@ -1339,7 +1437,7 @@ Scegli e tratta: "La scuola è uno strumento di liberazione o di conformismo?" D
 ## ✅ C2 答案与评分
 
 * **Ascolto**：1.B 2.A 3.B 4.B 5.B 6.B
-* **Lettura**：7.B 8.B 9.B 10.B 11.B 12.B | Ordine: a→b→c→d→e→f→g→h→i→j→k
+* **Lettura**：7.B 8.B 9.B 10.B 11.B 12.B | Ordine: I→H→A→B→G→F→C→K→E→J→D
 * **Analisi**：
   * Prova1：1.costituisca 2.influenzi 3.neutralizzare 4.può 5.disegna 6.fosse 7.imporre / coltivare 8.bench'io 9.è 10.fatica 11.qualora 12.risulta 13.si arrenda 14.riconosca 15.legittimato 16.esigono 17.rimanga 18.può 19.trasforma 20.sia
   * Prova2：21.B 22.C 23.A 24.D 25.B 26.C 27.A 28.D 29.B 30.C 31.A 32.D 33.B 34.C 35.A 36.D 37.A 38.C 39.D 40.B

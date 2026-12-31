@@ -19,7 +19,9 @@
 
 > 考试时由录音播放。以下为「听力原文（模拟音频文本）」，共 3 段日常短对话，附 5 道三选一（A/B/C）理解题。
 
-**Dialogo 1 — La mia famiglia e il mio amico**— Ciao Marco! Quanti anni hai?
+**Dialogo 1 — La mia famiglia e il mio amico**
+
+— Ciao Marco! Quanti anni hai?
 
 — Ho nove anni.
 
@@ -31,7 +33,9 @@
 
 — Il mio amico Ahmed è egiziano. Lui parla arabo e italiano.
 
-**Dialogo 2 — Una nuova amica**— Ciao! Io sono Giulia.
+**Dialogo 2 — Una nuova amica**
+
+— Ciao! Io sono Giulia.
 
 — Ciao Giulia, io sono Lin.
 
@@ -43,7 +47,9 @@
 
 — Io ho molti amici di culture diverse!
 
-**Dialogo 3 — Un nuovo amico**— Mamma, ho un nuovo amico! Si chiama Tom ed è americano.
+**Dialogo 3 — Un nuovo amico**
+
+— Mamma, ho un nuovo amico! Si chiama Tom ed è americano.
 
 — Che bello! Quanti anni ha?
 
@@ -212,26 +218,54 @@
 > Ogni anno, in primavera, il nostro quartiere organizza una festa multiculturale. Quest'anno l'evento è nella palestra della scuola, dalle 16:00 alle 22:00 di sabato 25 maggio. Ci sono stand con cibi di tutto il mondo: dolma dalla Turchia, samosa dall'India, tajine dal Marocco e pizza italiana. I bambini possono dipingere bandiere e ascoltare fiabe in diverse lingue. Un gruppo di ragazzi suona musica dal vivo. L'entrata è libera e tutti sono benvenuti. Porta la tua specialità!
 
 1. La festa è…  A) in inverno  B) in primavera  C) in autunno
+
 2. Dove si svolge?  A) in piazza  B) nella palestra  C) al parco
+
 3. Il tajine è di…  A) India  B) Marocco  C) Turchia
+
 4. L'entrata è…  A) a pagamento  B) libera  C) solo su invito
 
-**Prova 2 — 4 微文本，各 3 句判断（Vero/Falso）**
+**Prova 2 — 4 micro-testi (Vero/Falso, 5–16)**
 
-* T1: «Ho un nuovo vicino egiziano. Si chiama Omar. Abita al piano terra.» → 3 判断
-* T2: «La festa è domenica. C'è musica dal vivo. Porto il sushi.» → 3 判断
-* T3: «Mia nonna parla arabo. Insegna italiano. È contenta.» → 3 判断
-* T4: «Il vicino suona la chitarra. È peruviano. Ha 30 anni.» → 3 判断
+T1: «Ho un nuovo vicino egiziano. Si chiama Omar. Abita al piano terra.»
 
-（共 12 判断，示例：①Il vicino egiziano si chiama Omar. V/F ②Abita al primo piano. V/F ③La festa è domenica. V/F …）
+T2: «La festa è domenica. C'è musica dal vivo. Porto il sushi.»
 
-**Prova 3 — 4 短文 + 8 描述配对（abbinamenti）**
+T3: «Mia nonna parla arabo. Insegna italiano. È contenta.»
 
-> A. Una famiglia peruviana apre un ristorante di ceviche.
-> B. Una ragazza cinese insegna calligrafia ai bambini.
-> C. Un coro multilingue canta canzoni del mondo.
-> D. Un vicino indiano organizza lezioni di yoga.
-> Descrizioni (8): 1-cucina, 2-scrittura, 3-musica, 4-sport, 5-cibo peruviano, 6-pittura, 7-canto, 8-corpo e respiro → abbina A-B-C-D.
+T4: «Il vicino suona la chitarra. È peruviano. Ha 30 anni.»
+
+5. T1: Il vicino egiziano si chiama Omar.  ☐ Vero ☐ Falso
+6. T1: Abita al primo piano.  ☐ Vero ☐ Falso
+7. T1: Il vicino è egiziano.  ☐ Vero ☐ Falso
+8. T2: La festa è domenica.  ☐ Vero ☐ Falso
+9. T2: Alla festa c'è musica dal vivo.  ☐ Vero ☐ Falso
+10. T2: Chi parla porta il sushi.  ☐ Vero ☐ Falso
+11. T3: La nonna parla arabo.  ☐ Vero ☐ Falso
+12. T3: La nonna insegna arabo.  ☐ Vero ☐ Falso
+13. T3: La nonna è contenta.  ☐ Vero ☐ Falso
+14. T4: Il vicino suona la chitarra.  ☐ Vero ☐ Falso
+15. T4: Il vicino è peruviano.  ☐ Vero ☐ Falso
+16. T4: Il vicino ha 40 anni.  ☐ Vero ☐ Falso
+
+**Prova 3 — 4 brevi testi + 8 descrizioni (abbinamenti, 17–24)**
+
+Testo A: «Una famiglia peruviana apre un ristorante di ceviche.»
+
+Testo B: «Una ragazza cinese insegna calligrafia ai bambini.»
+
+Testo C: «Un coro multilingue canta canzoni del mondo.»
+
+Testo D: «Un vicino indiano organizza lezioni di yoga.»
+
+17. Si cucinano piatti tipici. — a) Testo A (ristorante peruviano)
+18. Si impara la scrittura cinese. — b) Testo B (calligrafia cinese)
+19. Si ascolta musica dal vivo. — c) Testo C (coro multilingue)
+20. Si fa movimento e sport. — d) Testo D (lezioni di yoga)
+21. Si mangia il ceviche. — a) Testo A (ristorante peruviano)
+22. Si dipinge con il pennello. — b) Testo B (calligrafia cinese)
+23. Si canta in più lingue. — c) Testo C (coro multilingue)
+24. Si cura il corpo e il respiro. — d) Testo D (lezioni di yoga)
 
 ### 3. Analisi delle strutture di accoglienza（语法，约 40 分钟）
 
@@ -266,7 +300,7 @@
 **Prova 3 — Cloze（8 空，搭配）**
 
 > Sabato ho \_\_\_\_\_\_ (1) il nuovo vicino. Abita \_\_\_\_\_\_ (2) a noi e parla bene \_\_\_\_\_\_ (3) italiano. La sua cucina è \_\_\_\_\_\_ (4) per tutti. Ci siamo \_\_\_\_\_\_ (5) subito. La festa è \_\_\_\_\_\_ (6) \_\_\_\_\_\_ (7) tutti. È un \_\_\_\_\_\_ (8) di amicizia.
-> (opzioni: conosciuto / vicino / in / aperta / trovati / aperta / a / segno …)
+> (opzioni: conosciuto / vicino / in / aperta / trovati / aperta / a / segno)
 
 ### 4. Produzione scritta（写作，约 40 分钟）
 
@@ -287,7 +321,7 @@
 ### ✅ A2 答案与评分
 
 * **Ascolto P1**: 1-B, 2-A, 3-B, 4-B, 5-B, 6-B；**P2**: 1-B, 2-A, 3-B, 4-B, 5-B, 6-B
-* **Lettura P1**: 1-B, 2-B, 3-B, 4-B；**P2 示例**: T1①V②F(è piano terra, non primo)③V；**P3**: A-1,5 / B-2,6 / C-3,7 / D-4,8
+* **Lettura P1**: 1-B, 2-B, 3-B, 4-B；P2: 5-V, 6-F, 7-V, 8-V, 9-V, 10-V, 11-V, 12-F, 13-V, 14-V, 15-V, 16-F；P3: 17-a, 18-b, 19-c, 20-d, 21-a, 22-b, 23-c, 24-d
 * **Analisi P1**: 1-vicini, 2-festa, 3-donne, 4-amico/amiche, 5-bandiere, 6-piatto, 7-tradizioni, 8-stand, 9-musiche, 10-bambini；P2: 1-è arrivato, 2-abitavo, 3-abbiamo organizzato, 4-è venuta, 5-parlavano, 6-hai conosciuto, 7-era, 8-ho imparato, 9-avete portato, 10-ha suonato；P3: 1-conosciuto, 2-vicino, 3-in, 4-aperta, 5-trovati, 6-aperta, 7-a, 8-segno
 * **Scrittura 范例 P1（约 52 词）**：
 
@@ -394,17 +428,20 @@
 > 13. I bambini imparano più velocemente. (V)
 > 14. La motivazione è importante. (V)
 
-**Prova 3 — Ordinamento（11 句排序）** 将打乱的段落按逻辑重排（示例给出 8 句）：
+**Prova 3 — Ordinamento（8 句排序）**
 
-> A. Molti immigrati arrivano in Italia per lavoro.
-> B. Il primo ostacolo è spesso la lingua.
-> C. I corsi di italiano diventano essenziali.
-> D. Con la lingua arriva anche il lavoro.
-> E. Le famiglie si stabiliscono nei quartieri.
-> F. I bambini vanno a scuola e fanno amicizia.
-> G. Con il tempo nascono rapporti di vicinato.
-> H. L'integrazione è un processo lento ma possibile.
-> (Ordine: A → E → B → C → D → F → G → H)
+Metti in ordine logico le frasi da A a H.
+
+A. I bambini vanno a scuola e fanno amicizia.
+B. Molti immigrati arrivano in Italia per lavoro.
+C. Le famiglie si stabiliscono nei quartieri.
+D. Con la lingua arriva anche il lavoro.
+E. Il primo ostacolo è spesso la lingua.
+F. Con il tempo nascono rapporti di vicinato.
+G. I corsi di italiano diventano essenziali.
+H. L'integrazione è un processo lento ma possibile.
+
+> ✅ Ordine corretto: B C E G D A F H
 
 ### 3. Analisi delle strutture（语法，约 60 分钟）
 
@@ -497,7 +534,7 @@
 ### ✅ B1 答案与评分
 
 * **Ascolto P1**: 1-B, 2-A, 3-B, 4-B, 5-B, 6-B, 7-A；**P2**: 1-B, 2-B, 3-B, 4-B, 5-B, 6-B, 7-B；**P3**: 1-V,2-F,3-F,4-F,5-V,6-F,7-F,8-V,9-F,10-V,11-F,12-V
-* **Lettura P1**: 1-B,2-B,3-B,4-B,5-B,6-C,7-B；**P2**: 1-F,2-V,3-V,4-F,5-V,6-F,7-V,8-F,9-V,10-V,11-V,12-F,13-V,14-V；**P3**: A-E-B-C-D-F-G-H
+* **Lettura P1**: 1-B,2-B,3-B,4-B,5-B,6-C,7-B；**P2**: 1-F,2-V,3-V,4-F,5-V,6-F,7-V,8-F,9-V,10-V,11-V,12-F,13-V,14-V；**P3**: B-C-E-G-D-A-F-H
 * **Analisi P1**: 1-lo, 2-a, 3-con, 4-Mi, 5-più, 6-Un, 7-a, 8-due, 9-più, 10-gli, 11-in, 12-una, 13-di, 14-in, 15-per, 16-la, 17-al, 18-le, 19-un, 20-con；P2: 1-arrivai, 2-parlo, 3-studierai, 4-ho incontrato, 5-trovi, 6-cucinava, 7-È, 8-avesse, 9-vediamo, 10-sento, 11-andremo, 12-ha frequentato, 13-imparerei, 14-finisci, 15-sia, 16-giocavo, 17-vengono, 18-partecipiate, 19-abbiamo capito, 20-Stai；P3: 1-A, 2-A, 3-A, 4-B, 5-B, 6-A, 7-A, 8-A, 9-A, 10-B, 11-A, 12-B, 13-A, 14-A, 15-A；P4: 1-a, 2-b, 3-c, 4-d, 5-e, 6-f, 7-g, 8-h, 9-i, 10-j
 * **Scrittura 范例 P1（约 112 词）**：
 
@@ -602,17 +639,20 @@
 > 13. È gestito da una associazione volontaria. (V)
 > 14. Chiude durante le feste comandate. (V)
 
-**Prova 3 — Ordinamento（11 句排序，示例 8 句）**
+**Prova 3 — Ordinamento（8 句排序）**
 
-> A. Il diritto di cittadinanza ha radici storiche lontane.
-> B. Nelle società moderne si è esteso a nuovi soggetti.
-> C. Oggi include anche chi è nato sul territorio.
-> D. Tuttavia restano esclusioni basate sulla nascita.
-> E. Le Corti hanno corretto alcune disparità.
-> F. Il dibattito coinvolge etica e politica.
-> G. Il pluralismo richiede pari diritti.
-> H. La cittadinanza resta una frontiera aperta.
-> (Ordine: A → B → C → D → E → F → G → H)
+Metti in ordine logico le frasi da A a H.
+
+A. Il dibattito coinvolge etica e politica.
+B. Il diritto di cittadinanza ha radici storiche lontane.
+C. Oggi include anche chi è nato sul territorio.
+D. La cittadinanza resta una frontiera aperta.
+E. Nelle società moderne si è esteso a nuovi soggetti.
+F. Le Corti hanno corretto alcune disparità.
+G. Il pluralismo richiede pari diritti.
+H. Tuttavia restano esclusioni basate sulla nascita.
+
+> ✅ Ordine corretto: B E C H F A G D
 
 ### 3. Analisi delle strutture（语法，约 60 分钟）
 
@@ -701,7 +741,7 @@
 ### ✅ B2 答案与评分
 
 * **Ascolto P1**: 1-B,2-B,3-B,4-B,5-B,6-B,7-B；**P2**: 1-B,2-B,3-B,4-B,5-B,6-B,7-B；**P3**: 1-V,2-F,3-V,4-F,5-V,6-F,7-F,8-V,9-F,10-F,11-V,12-F
-* **Lettura P1**: 1-B,2-B,3-A,4-B,5-B,6-A,7-B；**P2**: 1-F,2-V,3-V,4-V,5-F,6-V,7-V,8-V,9-F,10-F,11-V,12-V,13-V,14-V；**P3**: A-B-C-D-E-F-G-H
+* **Lettura P1**: 1-B,2-B,3-A,4-B,5-B,6-A,7-B；**P2**: 1-F,2-V,3-V,4-V,5-F,6-V,7-V,8-V,9-F,10-F,11-V,12-V,13-V,14-V；**P3**: B-E-C-H-F-A-G-D
 * **Analisi P1**: 1-ci, 2-gli, 3-più, 4-Ne, 5-si, 6-degna, 7-a, 8-Qualsiasi, 9-noi, 10-gli, 11-Mi, 12-le, 13-più, 14-Ne, 15-li, 16-a, 17-si, 18-caro, 19-con, 20-Gli；P2: 1-cambiasse, 2-garantisca, 3-ha approvato, 4-sarebbe, 5-ottenga, 6-parlava, 7-È, 8-fossero, 9-chiediamo, 10-rappresenti, 11-sarebbe passata, 12-siano, 13-sostiene, 14-essendo, 15-Volevano, 16-potessi, 17-è stata, 18-apra, 19-rimarrebbero, 20-debba；P3: 1-A, 2-A, 3-B, 4-A, 5-B, 6-B, 7-B, 8-B, 9-B, 10-B, 11-B, 12-B, 13-B, 14-B, 15-B；P4: 1-a, 2-b, 3-c, 4-d, 5-e, 6-f, 7-g, 8-h, 9-i, 10-j
 * **Scrittura 范例 P1（约 132 词）**：
 
@@ -752,23 +792,35 @@
 > La società multietnica non è un traguardo ma un processo. Chi la descrive come minaccia strumentalizza paure antiche; chi la celebra senza riserve ignora le disuguaglianze reali. La posta in gioco è democratica: o si allarga la cittadinanza o si restringono le libertà di tutti.
 
 1. Il tono è… a) propagandistico b) analitico c) comico
+
 2. Chi la "celebra senza riserve"… a) vede le disuguaglianze b) le ignora c) le nega
+
 3. La posta in gioco è… a) economica b) democratica c) militare
+
 4. L'autore sostiene che… a) restringere le libertà b) allargare la cittadinanza c) chiudere i confini
 
-**Parte 2 — Articolo di rivista（politiche migratorie，判断 2 + 开放简答 2）**
+**Parte 2 — Articolo di rivista（politiche migratorie，2 判断 + 2 开放简答）**
 
-> L'Unione Europea fatica a una politica comune. Gli Stati conservano il controllo delle frontiere, ma le rotte migratorie sono continentali. (Giudica: 1. L'UE ha pieno controllo delle politiche. F 2. Le rotte sono continentali. V) + (Aperto: 3. Quali attori ostacolano l'unità? 4. Proponi una riforma.)
+> L'Unione Europea fatica ad avere una politica comune. Gli Stati conservano il controllo delle frontiere, ma le rotte migratorie sono continentali.
+
+1. L'UE ha il pieno controllo delle politiche migratorie.  ☐ Vero ☐ Falso
+
+2. Le rotte migratorie sono continentali.  ☐ Vero ☐ Falso
+
+3. （开放简答）Quali attori ostacolano l'unità europea? ⟦rif: Gli Stati nazionali, che difendono la propria sovranità sui confini, e i partiti che usano il tema migratorio in chiave elettorale.⟧
+
+4. （开放简答）Proponi una riforma delle politiche migratorie. ⟦rif: Un sistema europeo comune di asilo, con quote di ricollocamento dei richiedenti e controlli condivisi alle frontiere esterne.⟧
 
 **Parte 3 — Ordinamento（句子排序，6 句）**
 
-> A. Le migrazioni sono fenomeno strutturale.
-> B. Le risposte nazionali si rivelano insufficienti.
-> C. Serve coordinamento europeo.
-> D. I diritti devono seguire le persone.
-> E. La cittadinanza va ripensata.
-> F. È una questione di coerenza democratica.
-> (Ordine: A → B → C → D → E → F)
+A. Serve un coordinamento europeo.
+B. I diritti devono seguire le persone.
+C. Le risposte nazionali si rivelano insufficienti.
+D. La cittadinanza va ripensata.
+E. Le migrazioni sono un fenomeno strutturale.
+F. È una questione di coerenza democratica.
+
+> ✅ Ordine corretto: E C A B D F
 
 ### 3. Analisi delle strutture（语法，约 75 分钟）
 
@@ -853,7 +905,7 @@
 ### ✅ C1 答案与评分
 
 * **Ascolto**: P1: 1-b, 2-b；P2: 3-b, 4-b；P3: 5-b
-* **Lettura P1**: 1-b, 2-b, 3-b, 4-b；P2: 1-F, 2-V；P3: A-B-C-D-E-F
+* **Lettura P1**: 1-b, 2-b, 3-b, 4-b；P2: 1-F, 2-V；P3: E→C→A→B→D→F
 * **Analisi P1**: 1-in cui, 2-dove, 3-mentre, 4-perché, 5-la quale, 6-dove, 7-Benché, 8-che, 9-da cui, 10-non, 11-secondo cui, 12-in cui, 13-Poiché, 14-dove, 15-a cui, 16-Affinché, 17-di cui, 18-Sebbene, 19-con la quale, 20-Ove；P2: 1-sono, 2-arriva, 3-mentre, 4-È, 5-crediamo, 6-che, 7-Senza, 8-soffre, 9-sono, 10-perché, 11-chiede, 12-È, 13-conservano, 14-mentre, 15-è, 16-proponiamo, 17-Senza, 18-devono, 19-Benché, 20-dipende；P3: 1-precaria, 2-inefficaci, 3-strutturale, 4-coesione, 5-porosa, 6-pregiudizio, 7-sospesa, 8-dialogo, 9-seconde, 10-equa, 11-marginalizzazione, 12-inclusivo, 13-sovranità, 14-acceso, 15-coerenza；P4: 1-è stata approvata dal Parlamento, 2-sono esclusi dalle politiche, 3-vengono riconosciuti, 4-sono accolte dalla società, 5-è stato aperto dal Comune, 6-sono frequentati dalle famiglie, 7-sono stati superati, 8-sono integrati dalla scuola, 9-sarà discussa dal senato, 10-è costruito dai cittadini
 * **Scrittura 范例 P1（约 270 词）**：
 
@@ -900,29 +952,40 @@
 
 ### 2. Lettura（阅读，约 80 分钟）
 
-**Parte 1 — Saggio letterario/filosofico（含抽象与象征，4 单选 + 1 open）**
+**Parte 1 — Saggio letterario/filosofico（含抽象与象征，4 单选 + 1 开放）**
 
 > L'alterità abita il cuore stesso dell'identità. Non esiste soggetto senza la mediazione dell'altro; la frontiera non separa due essenze, ma è il luogo dove l'una si costituisce nell'incontro con l'altra. Il postcolonialismo legge in questa dinamica la traccia di una violenza fondativa, mai del tutto elaborata.
 
 1. Il soggetto esiste… a) da solo b) tramite l'altro c) prima dell'altro
+
 2. La frontiera è… a) separazione b) luogo di costituzione c) muro
+
 3. La violenza è detta… a) presente b) fondativa c) assente
+
 4. Il tono è… a) divulgativo b) accademico c) umoristico
-5. (Open) Quale "violenza fondativa" citeresti?
 
-**Parte 2 — Testo giuridico/accademico（2 判断 + 开放简答）**
+5. （开放简答）Quale "violenza fondativa" citeresti? ⟦rif: La violenza che fonda l'ordine coloniale: la spoliazione delle terre, la schiavitù e l'imposizione del sapere europeo come universale.⟧
 
-> La cittadinanza, nel diritto moderno, fonde il principio di territorialità e quello di ius sanguinis. (Giudica: 1. La cittadinanza fonde due principi. V 2. È solo ius soli. F) + (Open: 3. Quale predominava nel colonialismo?)
+**Parte 2 — Testo giuridico/accademico（2 判断 + 1 开放简答）**
+
+> La cittadinanza, nel diritto moderno, fonde il principio di territorialità e quello di ius sanguinis.
+
+1. La cittadinanza fonde due principi.  ☐ Vero ☐ Falso
+
+2. La cittadinanza si basa solo sullo ius soli.  ☐ Vero ☐ Falso
+
+3. （开放简答）Quale principio predominava nel colonialismo? ⟦rif: Predominava lo ius sanguinis, inteso come appartenenza etnica e razziale; la territorialità si afferma con lo Stato-nazione moderno.⟧
 
 **Parte 3 — Ordinamento（句子排序，6 句，含隐喻）**
 
-> A. L'identità si costruisce nell'incontro.
-> B. L'altro non è un ostacolo ma una soglia.
-> C. Il colonialismo ha fissato gerarchie di senso.
-> D. Il postcolonialismo le decostruisce.
-> E. Riconoscere l'alterità è un atto politico.
-> F. La convivenza esige nuove narrazioni.
-> (Ordine: A → B → C → D → E → F)
+A. L'altro non è un ostacolo ma una soglia.
+B. La convivenza esige nuove narrazioni.
+C. Il colonialismo ha fissato gerarchie di senso.
+D. Il postcolonialismo le decostruisce.
+E. L'identità si costruisce nell'incontro.
+F. Riconoscere l'alterità è un atto politico.
+
+> ✅ Ordine corretto: E A C D F B
 
 ### 3. Analisi delle strutture（语法/句法/文本分析，约 90 分钟）
 
@@ -1025,7 +1088,7 @@
 ### ✅ C2 答案与评分
 
 * **Ascolto**: P1: 1-b, 2-b, 3-b；P2: 4-b, 5-b；P3: 6-b
-* **Lettura P1**: 1-b, 2-b, 3-b, 4-b；P2: 1-V, 2-F；P3: A-B-C-D-E-F
+* **Lettura P1**: 1-b, 2-b, 3-b, 4-b；P2: 1-V, 2-F；P3: E→A→C→D→F→B
 * **Analisi P1**: 1-riconosciuto, 2-riveda, 3-Avendo, 4-essendoci, 5-sia, 6-Fosse, 7-deliberò, 8-siano rispettati, 9-risolvere, 10-presenti, 11-avessimo potuto, 12-sia, 13-Letto, 14-fosse, 15-abbia, 16-redatto, 17-fossimo intervenuti, 18-sia, 19-Avuto, 20-tuteli；P2: 1-di, 2-ne, 3-di, 4-xenofobo, 5-è, 6-si, 7-dei, 8-incoerente, 9-del, 10-ne, 11-è, 12-della, 13-si, 14-dell', 15-apre, 16-Ne, 17-ha, 18-si, 19-di, 20-è；P3: 1-postcoloniale, 2-egemonia, 3-elitario, 4-alterità, 5-egemonica, 6-sapere, 7-decoloniale, 8-subalternità, 9-inclusivo, 10-sovranità, 11-assiologica, 12-canone, 13-dissonante, 14-alterità, 15-decoloniale；P4: 1-I cittadini di origine estera sono tenuti a integrarsi, 2-Molti sono esclusi dalla legge, 3-È nell'incontro con l'altro che ci comprendiamo, 4-La gerarchizzazione coloniale ha creato gerarchie, 5-È dovere dello Stato garantire il riconoscimento dei diritti, 6-Le periferie sono ignorate dalle politiche, 7-È la verità che diciamo, senza mezzi termini, 8-Il silenziamento delle voci periferiche da parte del sapere occidentale, 9-L'identità si costituisce come costruzione relazionale, 10-Si impone il rispetto della differenza in quanto tale
 * **Scrittura 范例 P1（riassunto + saggio，约 390 词）**：
 

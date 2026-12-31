@@ -22,7 +22,9 @@
 
 > 考试时由考官朗读或播放录音两遍。以下为「听力原文（模拟音频文本）」。
 
-**Testo 1 — Marco e la mamma**Mamma: Marco, vai a scuola a piedi o in autobus?
+**Testo 1 — Marco e la mamma**
+
+Mamma: Marco, vai a scuola a piedi o in autobus?
 
 Marco: Vado a scuola in autobus. La scuola è lontana.
 
@@ -30,7 +32,9 @@ Mamma: A che ora parte l'autobus?
 
 Marco: Parte alle otto.
 
-**Testo 2 — Lucia e Paolo**Lucia: Ciao Paolo! Dove abiti?
+**Testo 2 — Lucia e Paolo**
+
+Lucia: Ciao Paolo! Dove abiti?
 
 Paolo: Abito in una città piccola, vicino al fiume.
 
@@ -38,7 +42,9 @@ Lucia: È bella la tua città?
 
 Paolo: Sì, è molto bella e tranquilla.
 
-**Testo 3 — Anna e Sara**Anna: Vieni con me in bicicletta?
+**Testo 3 — Anna e Sara**
+
+Anna: Vieni con me in bicicletta?
 
 Sara: No, oggi piove. Vado in autobus.
 
@@ -54,11 +60,17 @@ Anna: Va bene. Ci vediamo a scuola.
 
 ### 2. Lettura（阅读）⏱ 约 30 分钟 ｜ 题型：单选 / 判断 ｜ 约 5 题
 
-**Testo A — Un avviso（通知）**&#x4C;a scuola è in via Roma, numero 10. L'autobus numero 5 arriva davanti alla scuola. Il biglietto costa 1 euro.
+**Testo A — Un avviso（通知）**
 
-**Testo B — Una cartolina（明信片）**&#x43;iao mamma! Sono a Milano. La città è grande e bella. Vado a scuola in tram. Domani torno a casa. Un bacio, Giulia.
+La scuola è in via Roma, numero 10. L'autobus numero 5 arriva davanti alla scuola. Il biglietto costa 1 euro.
 
-**Domande**6. La scuola è in…  A) via Roma  B) via Milano  C) via Firenze
+**Testo B — Una cartolina（明信片）**
+
+Ciao mamma! Sono a Milano. La città è grande e bella. Vado a scuola in tram. Domani torno a casa. Un bacio, Giulia.
+
+**Domande**
+
+6. La scuola è in…  A) via Roma  B) via Milano  C) via Firenze
 
 7\. L'autobus numero 5 arriva…  A) in piazza  B) davanti alla scuola  C) al fiume
 
@@ -117,7 +129,9 @@ La mia città è (21. \_\_\_ ) A) piccoli B) piccola C) piccolo. Vado a scuola (
 | -------- | ------- | --------- | ----------------------------- |
 | ​        | ​       | ​         | ​                             |
 
-**Prova 2 — Scrivi un messaggio（写 2–3 句短消息 / 约 30–50 词）**&#x53;crivi a un amico: dove abiti, come vai a scuola e se la tua città è bella.
+**Prova 2 — Scrivi un messaggio（写 2–3 句短消息 / 约 30–50 词）**
+
+Scrivi a un amico: dove abiti, come vai a scuola e se la tua città è bella.
 
 > Esempio da completare / da scrivere: «Ciao Luca, abito a Bologna, una città bella. Vado a scuola in bicicletta perché la scuola è vicina. A presto!»
 
@@ -162,7 +176,9 @@ La mia città è (21. \_\_\_ ) A) piccoli B) piccola C) piccolo. Vado a scuola (
 
 > 「听力原文（模拟音频文本）」。
 
-**Prova 1 — Sei brevi dialoghi（6 题）**&#x44;1. A: Che autobus prendi? B: Il 12, va in centro. → Dove va l'autobus 12?
+**Prova 1 — Sei brevi dialoghi（6 题）**
+
+D1. A: Che autobus prendi? B: Il 12, va in centro. → Dove va l'autobus 12?
 
 D2. A: Il biglietto costa 1,50 euro. B: Va bene, grazie. → Quanto costa il biglietto?
 
@@ -174,7 +190,9 @@ D5. A: Preferisci il tram o la metro? B: Il tram, è più tranquillo. → Cosa p
 
 D6. A: La fermata è qui vicino? B: Sì, a due minuti. → Dov'è la fermata?
 
-**Prova 2 — Dialogo lungo（6 题）**&#x47;iulia parla con un impiegato all'ufficio informazioni della stazione.
+**Prova 2 — Dialogo lungo（6 题）**
+
+Giulia parla con un impiegato all'ufficio informazioni della stazione.
 
 Giulia: Scusi, come arrivo in centro?
 
@@ -209,7 +227,11 @@ Impiegato: Allora l'autobus 27 è perfetto.
 
 ### 2. Lettura（阅读）⏱ 约 40 分钟
 
-**Prova 1 — Testo \~150 词 + 4 单选**Il mio quartiere si chiama San Salvario, a Torino. È un quartiere vivace, pieno di negozi, bar e ragazzi. La mattina prendo il tram 4 per andare al lavoro; la fermata è proprio sotto casa. Ci sono anche molti mezzi pubblici: autobus, metro e biciclette condivise. Il mercato si fa il sabato in piazza. Non è un quartiere silenzioso, ma è comodo e allegro. La sera ci sono concerti gratuiti nel parco vicino.
+> 三部分：Prova 1（testo + 4 单选，13–16）；Prova 2（4 micro-testi + Vero/Falso 12 题，17–28）；Prova 3（4 testi + 8 abbinamenti，29–36）。
+
+**Prova 1 — Testo: Il mio quartiere（4 单选）**
+
+Il mio quartiere si chiama San Salvario, a Torino. È un quartiere vivace, pieno di negozi, bar e ragazzi. La mattina prendo il tram 4 per andare al lavoro; la fermata è proprio sotto casa. Ci sono anche molti mezzi pubblici: autobus, metro e biciclette condivise. Il mercato si fa il sabato in piazza. Non è un quartiere silenzioso, ma è comodo e allegro. La sera ci sono concerti gratuiti nel parco vicino.
 
 13\. San Salvario è a… A) Milano B) Torino C) Roma
 
@@ -219,33 +241,47 @@ Impiegato: Allora l'autobus 27 è perfetto.
 
 16\. La sera ci sono… A) film B) concerti gratuiti C) mostre
 
-**Prova 2 — 4 micro-testi, ciascuno 3 frasi Vero/Falso（12 题）**&#x54;1 (Orario). «L'autobus 9 passa ogni 20 minuti. Il biglietto costa 2 euro. La fermata è in piazza Garibaldi.» → (a) …ogni 20 minuti (b) …2 euro (c) …in piazza Garibaldi.
+**Prova 2 — 4 micro-testi (Vero/Falso, 17–28)**
 
-T2 (Messaggio). «Marco abita in periferia. Va a scuola in bicicletta perché la scuola è vicina. Il suo quartiere è molto tranquillo.» → (a) …in periferia (b) …in bicicletta (c) …tranquillo.
+T1 (Orario): «L'autobus 9 passa ogni 20 minuti. Il biglietto costa 2 euro. La fermata è in piazza Garibaldi.»
 
-T3 (Avviso metro). «La metro chiude alle 23. Ci sono tre linee in città. La linea nuova è la numero 4.» → (a) …alle 23 (b) …una sola linea (c) …è nuova.
+T2 (Messaggio): «Marco abita in periferia. Va a scuola in bicicletta perché la scuola è vicina. Il suo quartiere è molto tranquillo.»
 
-T4 (Parco). «Il parco è grande e verde. Ci sono cani e bambini che giocano. Il parco è aperto solo di giorno.» → (a) …grande (b) …cani e bambini (c) …aperto di notte.
+T3 (Avviso metro): «La metro chiude alle 23. Ci sono tre linee in città. La linea nuova è la numero 4.»
 
-17–28. Indica Vero (V) o Falso (F) per ciascuna frase a/b/c dei quattro testi.
+T4 (Parco): «Il parco è grande e verde. Ci sono cani e bambini che giocano. Il parco è aperto anche di notte.»
 
-**Prova 3 — 4 brevi testi + 8 descrizioni da abbinare（8 题）**
+17. T1: L'autobus 9 passa ogni 20 minuti.  ☐ Vero ☐ Falso
+18. T1: Il biglietto costa 2 euro.  ☐ Vero ☐ Falso
+19. T1: La fermata è in piazza Garibaldi.  ☐ Vero ☐ Falso
+20. T2: Marco abita in periferia.  ☐ Vero ☐ Falso
+21. T2: Marco va a scuola in bicicletta perché la scuola è vicina.  ☐ Vero ☐ Falso
+22. T2: Il quartiere di Marco è molto tranquillo.  ☐ Vero ☐ Falso
+23. T3: La metro chiude alle 23.  ☐ Vero ☐ Falso
+24. T3: In città c'è una sola linea della metro.  ☐ Vero ☐ Falso
+25. T3: La linea nuova è la numero 4.  ☐ Vero ☐ Falso
+26. T4: Il parco è grande e verde.  ☐ Vero ☐ Falso
+27. T4: Nel parco ci sono cani e bambini che giocano.  ☐ Vero ☐ Falso
+28. T4: Il parco è aperto solo di giorno.  ☐ Vero ☐ Falso
 
-* **Testo A（Orari autobus）**：«Linea 12: primo alle 5:30, ultimo alle 24:00. Frequenza 10 min. Biglietto 1,50 €.»
-* **Testo B（Mappa quartiere）**：«A nord il parco, a sud la stazione, a est il mercato, a ovest la scuola.»
-* **Testo C（Avviso bici）**：«Bike sharing: 200 bici in 15 stazioni. Primo noleggio gratis per 30 min.»
-* **Testo D（Negozio）**：«Edicola aperta 7–13 e 16–19. Vende biglietti autobus e giornali.»
+**Prova 3 — 4 brevi testi + 8 descrizioni (abbinamenti, 29–36)**
 
-Descrizioni da abbinare (29–36):
+Testo A (Orari autobus): «Linea 12: primo alle 5:30, ultimo alle 24:00. Frequenza 10 min. Biglietto 1,50 €.»
 
-29. Le bici si noleggiano in 15 stazioni. → \_\_\_
-30. La scuola è a ovest. → \_\_\_
-31. L'autobus passa ogni 10 minuti. → \_\_\_
-32. Si comprano i biglietti anche in edicola. → \_\_\_
-33. Il parco è a nord. → \_\_\_
-34. Il primo autobus è alle 5:30. → \_\_\_
-35. La bici è gratis per mezz'ora. → \_\_\_
-36. L'edicola chiude alle 19. → \_\_\_
+Testo B (Mappa quartiere): «A nord il parco, a sud la stazione, a est il mercato, a ovest la scuola.»
+
+Testo C (Avviso bici): «Bike sharing: 200 bici in 15 stazioni. Primo noleggio gratis per 30 min.»
+
+Testo D (Negozio): «Edicola aperta 7–13 e 16–19. Vende biglietti autobus e giornali.»
+
+29. Le bici si noleggiano in 15 stazioni. — c) Testo C (Avviso bici)
+30. La scuola è a ovest. — b) Testo B (Mappa quartiere)
+31. L'autobus passa ogni 10 minuti. — a) Testo A (Orari autobus)
+32. Si comprano i biglietti anche in edicola. — d) Testo D (Negozio)
+33. Il parco è a nord. — b) Testo B (Mappa quartiere)
+34. Il primo autobus è alle 5:30. — a) Testo A (Orari autobus)
+35. La bici è gratis per mezz'ora. — c) Testo C (Avviso bici)
+36. L'edicola chiude alle 19. — d) Testo D (Negozio)
 
 ### 3. Analisi（语法）⏱ 约 40 分钟
 
@@ -262,7 +298,9 @@ Descrizioni da abbinare (29–36):
 9. \_\_\_ (la) mia città ha \_\_\_ (il) mercati \_\_\_ (colorato).
 10. \_\_\_ (quel) stazione è \_\_\_ (moderno).
 
-**Prova 2 — 10 空动词变位（近过去 / 未完成）**&#x31;1. Ieri (io prendere) \_\_\_\_\_\_ l'autobus 12.
+**Prova 2 — 10 空动词变位（近过去 / 未完成）**
+
+11. Ieri (io prendere) \_\_\_\_\_\_ l'autobus 12.
 
 12\. Da bambino (io abitare) \_\_\_\_\_\_ in periferia.
 
@@ -282,7 +320,9 @@ Descrizioni da abbinare (29–36):
 
 20\. Il quartiere (essere) \_\_\_\_\_\_ più tranquillo una volta.
 
-**Prova 3 — 8 完形（搭配）**&#x32;1. Vado a scuola \_\_\_ autobus. A) in B) con C) per
+**Prova 3 — 8 完形（搭配）**
+
+21. Vado a scuola \_\_\_ autobus. A) in B) con C) per
 
 22\. La fermata è \_\_\_ casa. A) vicino a B) vicino C) vicina
 
@@ -314,7 +354,7 @@ Descrizioni da abbinare (29–36):
 
 **Ascolto**：1.A 2.B 3.B 4.B 5.B 6.B 7.A 8.B 9.B 10.B 11.A 12.B
 
-**Lettura**：13.B 14.A 15.B 16.B；Prova2: T1 a)V b)V c)V；T2 a)V b)V c)V；T3 a)V b)F c)V；T4 a)V b)V c)F；Prova3 abbinamenti: 29→C 30→B 31→A 32→D 33→B 34→A 35→C 36→D.
+**Lettura**：13.B 14.A 15.B 16.B；Prova2: 17.V 18.V 19.V 20.V 21.V 22.V 23.V 24.F 25.V 26.V 27.V 28.F；Prova3: 29.c 30.b 31.a 32.d 33.b 34.a 35.c 36.d
 
 **Analisi**：1.il/bello 2.quell'/nuovo 3.i/piccoli 4.la/lontana 5.degli/simpatici 6.quel/verde 7.il/numero 4 8.le/ciclabili 9.i/colorati 10.quella/moderna 11.ho preso 12.abitavo 13.hanno aperto 14.andavamo 15.hai comprato 16.passava 17.ho conosciuto 18.viveva 19.abbiamo perso 20.era 21.A 22.A 23.A 24.A 25.C 26.B 27.A 28.A
 
@@ -328,60 +368,89 @@ Descrizioni da abbinare (29–36):
 
 ### 1. Ascolto（听力）⏱ 约 30 分钟
 
-**Prova 1 — 7 短对话，三选一（听力原文）**&#x44;1. A: Abiti in città o in campagna? B: In campagna, ma lavoro in città. → Dove lavora?
+> 三部分：Prova 1（7 短对话，三选一，1–7）；Prova 2（1 长对话，三选一，8–14）；Prova 3（1 长文，判断正误 Vero/Falso，15–26）。
 
-D2. A: Preferisci la bici o l'auto? B: La bici, fa bene alla salute. → Cosa preferisce?
+**Prova 1 — 7 短对话（三选一）**
 
-D3. A: Il bike sharing costa tanto? B: No, la prima mezz'ora è gratis. → La prima mezz'ora?
+> D1. A: Abiti in città o in campagna? B: In campagna, ma lavoro in città.
+> D2. A: Preferisci la bici o l'auto? B: La bici, fa bene alla salute.
+> D3. A: Il bike sharing costa tanto? B: No, la prima mezz'ora è gratis.
+> D4. A: Vai in ufficio in treno? B: Sì, evito il traffico.
+> D5. A: Com'è il tuo quartiere? B: Tranquillo, ma lontano dal centro.
+> D6. A: Ci sono piste ciclabili? B: Poche, purtroppo.
+> D7. A: Domani piove? B: Sì, userò l'autobus.
 
-D4. A: Vai in ufficio in treno? B: Sì, evito il traffico. → Perché il treno?
+**Prova 2 — 1 长对话（三选一，8–14）**
 
-D5. A: Com'è il tuo quartiere? B: Tranquillo, ma lontano dal centro. → Dov'è?
+> Giornalista: Cosa pensa della vita in città rispetto alla campagna?
+> Signora Conti: Sono nata in campagna, ma vivo in città da 20 anni. In città tutto è più comodo: trasporti, negozi, ospedale. Però la campagna è più silenziosa e l'aria è migliore. Mio figlio usa il bike sharing ogni giorno; non ha la macchina. Secondo me il futuro è ibrido: città con più verde, campagna con più servizi.
 
-D6. A: Ci sono piste ciclabili? B: Poche, purtroppo. → Le piste ciclabili?
+**Prova 3 — Intervista sul bike sharing（Vero/Falso, 15–26）**
 
-D7. A: Domani piove? B: Sì, userò l'autobus. → Domani?
+> Il bike sharing sta cambiando le nostre città. A Milano ci sono 5.000 bici pubbliche. Gli utenti le prendono con il telefono. Nelle piccole città il servizio funziona meno, perché la gente usa la macchina. In campagna il bike sharing non esiste. Secondo uno studio, il 60% dei giovani preferisce la bici all'auto in città. Il comune vuole ampliare il servizio entro il 2026.
 
-Domande (1–7): 1. Lavora… 2. Preferisce… 3. La prima mezz'ora è… 4. Prende il treno per… 5. Il quartiere è… 6. Le piste ciclabili sono… 7. Domani userà…
+**题目（1–26）**
 
-**Prova 2 — 1 长对话，7 单选（听力原文）**&#x47;iornalista: Cosa pensa della vita in città rispetto alla campagna?
-
-Signora Conti: Sono nata in campagna, ma vivo in città da 20 anni. In città tutto è più comodo: trasporti, negozi, ospedale. Però la campagna è più silenziosa e l'aria è migliore. Mio figlio usa il bike sharing ogni giorno; non ha la macchina. Secondo me il futuro è ibrido: città con più verde, campagna con più servizi.
-
-Domande (8–14): 8. La signora Conti vive in città da… 9. In città è più comodo per… 10. La campagna ha… 11. Il figlio usa… 12. Il figlio ha la macchina? 13. Secondo lei il futuro è… 14. Cosa vuole in più in campagna?
-
-**Prova 3 — 1 长文，判断正误（Vero/Falso，12 题）**　← 改革点：判断正误
-
-> 「听力原文（模拟音频文本）」于各 prova 前给出。
-
-**Testo Prova 3 — Intervista sul bike sharing**「Il bike sharing sta cambiando le nostre città. A Milano ci sono 5.000 bici pubbliche. Gli utenti le prendono con il telefono. Nelle piccole città il servizio funziona meno, perché la gente usa la macchina. In campagna il bike sharing non esiste. Secondo uno studio, il 60% dei giovani preferisce la bici all'auto in città. Il comune vuole ampliare il servizio entro il 2026.»
-
-Domande Vero/Falso (1–12):
-
-1. A Milano ci sono 5.000 bici pubbliche. (V)
-2. Gli utenti le prendono con la carta. (F)
-3. In campagna il bike sharing esiste. (F)
-4. Il 60% dei giovani preferisce la bici all'auto in città. (V)
-5. Nelle piccole città il servizio funziona bene. (F)
-6. La gente in periferia usa poco la macchina. (F)
-7. Il comune vuole ampliare il servizio entro il 2026. (V)
-8. Il bike sharing è nato a Roma. (F)
-9. Le bici si sbloccano con il telefono. (V)
-10. In città non ci sono piste ciclabili. (F)
-11. Lo studio cita i giovani come principali utenti. (V)
-12. Il servizio è gratuito tutto il giorno. (F)
+* P1: 1. Dove lavora B? a) In campagna b) In città c) All'estero；2. Cosa preferisce B? a) La bici b) L'auto c) Il treno；3. La prima mezz'ora di bike sharing è… a) a pagamento b) gratis c) vietata；4. B prende il treno per… a) evitare il traffico b) risparmiare c) leggere；5. Il quartiere di B è… a) caotico b) tranquillo ma lontano dal centro c) in centro；6. Le piste ciclabili sono… a) tante b) poche c) assenti；7. Domani B userà… a) l'autobus b) la bici c) l'auto
+* P2: 8. La signora Conti vive in città da… a) 2 anni b) 20 anni c) 10 anni；9. In città è più comodo per… a) trasporti, negozi e ospedale b) l'aria pulita c) il silenzio；10. La campagna ha… a) più traffico b) aria migliore e silenzio c) più negozi；11. Il figlio usa… a) il bike sharing ogni giorno b) l'auto c) il treno；12. Il figlio ha la macchina? a) Sì b) No c) Solo la domenica；13. Secondo lei il futuro è… a) solo città b) ibrido c) solo campagna；14. Cosa vuole in più in campagna? a) Più servizi b) Più fabbriche c) Più traffico
+* P3: 15. A Milano ci sono 5.000 bici pubbliche. (Vero / Falso)；16. Gli utenti le prendono con la carta. (Vero / Falso)；17. In campagna il bike sharing esiste. (Vero / Falso)；18. Il 60% dei giovani preferisce la bici all'auto in città. (Vero / Falso)；19. Nelle piccole città il servizio funziona bene. (Vero / Falso)；20. La gente in periferia usa poco la macchina. (Vero / Falso)；21. Il comune vuole ampliare il servizio entro il 2026. (Vero / Falso)；22. Il bike sharing è nato a Roma. (Vero / Falso)；23. Le bici si sbloccano con il telefono. (Vero / Falso)；24. In città non ci sono piste ciclabili. (Vero / Falso)；25. Lo studio cita i giovani come principali utenti. (Vero / Falso)；26. Il servizio è gratuito tutto il giorno. (Vero / Falso)
 
 ### 2. Lettura（阅读）⏱ 约 50 分钟
 
-**Prova 1 — 7 单选**（testo \~250 词 su città vs campagna）
+> 三部分：Prova 1（testo + 7 单选，13–19）；Prova 2（testo + Vero/Falso 14 题，20–33）；Prova 3（11 句排序）。
 
-_Testo_: Vivere in città o in campagna? Non esiste una risposta unica. Chi sceglie la città ama i servizi: trasporti pubblici, ospedali, scuole, cultura. Chi preferisce la campagna cerca la tranquillità e un rapporto più diretto con la natura. Oggi però le due realtà si avvicinano: il bike sharing e il telelavoro permettono di vivere fuori dal centro senza rinunciare alla comodità. Secondo un sondaggio, il 45% dei giovani italiani vorrebbe abitare in un paese piccolo, ma con collegamenti veloci. La sfida dell'urbanistica futura è proprio questa: unire efficienza e qualità della vita.
+**Prova 1 — Testo: Città o campagna?（7 单选）**
 
-Domande (1–7): 1. Chi sceglie la città ama… 2. La campagna offre… 3. Cosa avvicina città e campagna? 4. Il bike sharing serve a… 5. Secondo il sondaggio, il 45% dei giovani vorrebbe… 6. Il telelavoro permette di… 7. La sfida futura è…
+Vivere in città o in campagna? Non esiste una risposta unica. Chi sceglie la città ama i servizi: trasporti pubblici, ospedali, scuole, cultura. Chi preferisce la campagna cerca la tranquillità e un rapporto più diretto con la natura. Oggi però le due realtà si avvicinano: il bike sharing e il telelavoro permettono di vivere fuori dal centro senza rinunciare alla comodità. Secondo un sondaggio, il 45% dei giovani italiani vorrebbe abitare in un paese piccolo, ma con collegamenti veloci. La sfida dell'urbanistica futura è proprio questa: unire efficienza e qualità della vita.
 
-**Prova 2 — 判断正误（Vero/Falso，14 题）**　← 改革点：判断正误（testo su bike sharing / vita in città）
+13. Chi sceglie la città ama… a) il silenzio b) i servizi c) la natura
 
-**Prova 3 — 11 句排序**（ricostruisci il testo sul trasporto urbano）
+14. La campagna offre… a) tranquillità e natura b) più ospedali c) più cultura
+
+15. Cosa avvicina oggi città e campagna? a) Il traffico b) Il bike sharing e il telelavoro c) Il costo delle case
+
+16. Il bike sharing serve a… a) spostarsi in città senza l'auto b) aumentare il traffico c) chiudere le scuole
+
+17. Secondo il sondaggio, il 45% dei giovani vorrebbe… a) abitare in una grande città b) abitare in un paese piccolo con collegamenti veloci c) lavorare all'estero
+
+18. Il telelavoro permette di… a) vivere fuori dal centro senza rinunciare alla comodità b) abbandonare il lavoro c) evitare del tutto i trasporti
+
+19. La sfida dell'urbanistica futura è… a) unire efficienza e qualità della vita b) costruire più centri commerciali c) allontanare i giovani
+
+**Prova 2 — Testo: Il bike sharing in città (Vero/Falso, 20–33)**
+
+Il bike sharing è arrivato in molte città italiane. A Milano il servizio conta più di 5.000 biciclette. Le bici si sbloccano con una app sul telefono. La prima mezz'ora costa poco. Nelle piccole città il servizio funziona meno. In campagna il bike sharing non esiste ancora. Secondo un sondaggio, il 60% dei giovani vorrebbe più piste ciclabili. Il Comune di Milano vuole ampliare il servizio entro il 2026. Alcuni cittadini si lamentano delle bici sporche. Le stazioni sono lontane dai quartieri periferici. Il traffico in centro è diminuito del 5%. Il servizio riduce anche l'inquinamento. Le bici sono disponibili solo di giorno. Gli utenti devono lasciare la bici nelle stazioni apposite.
+
+20. Il bike sharing è arrivato in molte città italiane.  ☐ Vero ☐ Falso
+21. A Milano il servizio conta più di 5.000 biciclette.  ☐ Vero ☐ Falso
+22. Le bici si sbloccano con una app sul telefono.  ☐ Vero ☐ Falso
+23. La prima mezz'ora è gratuita.  ☐ Vero ☐ Falso
+24. Nelle piccole città il servizio funziona bene.  ☐ Vero ☐ Falso
+25. In campagna il bike sharing non esiste ancora.  ☐ Vero ☐ Falso
+26. Il 60% dei giovani vorrebbe più piste ciclabili.  ☐ Vero ☐ Falso
+27. Il Comune di Milano vuole aumentare le tariffe nel 2026.  ☐ Vero ☐ Falso
+28. Il servizio milanese sarà ampliato entro il 2026.  ☐ Vero ☐ Falso
+29. Alcuni cittadini si lamentano delle bici sporche.  ☐ Vero ☐ Falso
+30. Le stazioni sono vicine a tutti i quartieri.  ☐ Vero ☐ Falso
+31. In centro il traffico è diminuito del 5%.  ☐ Vero ☐ Falso
+32. Il servizio riduce anche l'inquinamento.  ☐ Vero ☐ Falso
+33. Le bici sono disponibili ventiquattro ore su ventiquattro.  ☐ Vero ☐ Falso
+
+**Prova 3 — Ordina 11 frasi (34–44)**
+
+A. Gli utenti chiedono più sicurezza.
+B. Restano aperte le disuguaglianze tra centro e periferia.
+C. Solo un piano integrato può colmare il divario.
+D. Anche il telelavoro riduce gli spostamenti.
+E. Tuttavia le piste ciclabili sono ancora poche.
+F. Il bike sharing è il simbolo di questa svolta.
+G. Per decenni l'auto privata ha dominato le città.
+H. Così il traffico nelle ore di punta cala.
+I. Il trasporto urbano è al centro del dibattito.
+J. Oggi le amministrazioni puntano su mezzi pubblici e bici.
+K. Le periferie hanno meno collegamenti.
+
+> ✅ Ordine corretto: I G J F E A D H B K C
 
 ### 3. Analisi delle strutture（语法）⏱ 约 60 分钟 ｜ 65 题（4 部分）
 
@@ -408,7 +477,7 @@ Domande (1–7): 1. Chi sceglie la città ama… 2. La campagna offre… 3. Cosa
 19. Mi piace \_\_\_ (il) tram numero 9.
 20. Siamo orgogliosi \_\_\_ (di) città.
 
-**Parte 2 — 动词时态填空（20 空：直陈式近过去/未完成/将来）**　_Coniuga._&#x32;1. Ieri (io andare) \_\_\_\_\_\_ in campagna in bici.
+**Parte 2 — 动词时态填空（20 空：直陈式近过去/未完成/将来）**　_Coniuga._21. Ieri (io andare) \_\_\_\_\_\_ in campagna in bici.
 
 22\. Da bambino (io vivere) \_\_\_\_\_\_ in un paese piccolo.
 
@@ -448,7 +517,9 @@ Domande (1–7): 1. Chi sceglie la città ama… 2. La campagna offre… 3. Cosa
 
 40\. Stasera (noi uscire) \_\_\_\_\_\_ presto.
 
-**Parte 3 — 完形单选（15 题：近义/搭配）**&#x34;1. In città il traffico è sempre più \_\_\_ . A) forte B) intenso C) grosso
+**Parte 3 — 完形单选（15 题：近义/搭配）**
+
+41. In città il traffico è sempre più \_\_\_ . A) forte B) intenso C) grosso
 
 42\. Il comune ha \_\_\_ un nuovo parco. A) costruito B) realizzato C) fatto
 
@@ -478,7 +549,7 @@ Domande (1–7): 1. Chi sceglie la città ama… 2. La campagna offre… 3. Cosa
 
 55\. Preferisco vivere \_\_\_ , non in centro. A) in periferia B) periferia C) alla periferia
 
-**Parte 4 — 情景交际匹配（10 组）**　_Abbina A–J con 1–10._&#x41;. Scusi, dov'è la fermata dell'autobus? — 1. È qui accanto, a due minuti.
+**Parte 4 — 情景交际匹配（10 组）**　_Abbina A–J con 1–10._A. Scusi, dov'è la fermata dell'autobus? — 1. È qui accanto, a due minuti.
 
 B. Posso usare la sua bici? — 2. Volentieri, ma attento al traffico.
 
@@ -512,9 +583,9 @@ J. Dove parcheggio la bicicletta? — 10. Davanti alla stazione, c'è un portabi
 
 ### ✅ B1 答案与评分
 
-**Ascolto**：Prova1/2 单选按原文；Prova3 Vero/Falso campione: 1.V 2.F 3.F 4.V 5.V 6.F 7.V 8.F 9.V 10.F 11.V 12.F
+**Ascolto**：P1: 1-b, 2-a, 3-b, 4-a, 5-b, 6-b, 7-a；P2: 8-b, 9-a, 10-b, 11-a, 12-b, 13-b, 14-a；P3: 15-v, 16-f, 17-f, 18-v, 19-f, 20-f, 21-v, 22-f, 23-v, 24-f, 25-v, 26-f
 
-**Lettura**：Prova1 单选 7；Prova2 Vero/Falso 14；Prova3 ordine corretto delle 11 frasi.
+**Lettura**：P1: 13-b, 14-a, 15-b, 16-a, 17-b, 18-a, 19-a；P2: 20-v, 21-v, 22-v, 23-f, 24-f, 25-v, 26-v, 27-f, 28-v, 29-v, 30-f, 31-v, 32-v, 33-f；P3: Ordine: I→G→J→F→E→A→D→H→B→K→C
 
 **Analisi**：1.il 2.con 3.questo 4.il 5.a 6.il 7.da 8.una 9.di 10.il 11.un 12.a 13.quel 14.i 15.da 16.la 17.in 18.due 19.il 20.della 21.sono andato 22.vivevo 23.prenderemo 24.hanno aperto 25.usavo 26.farai 27.è arrivata 28.era 29.cambierò 30.abbiamo cenato 31.andrò 32.hanno passato 33.bevo 34.vivrai 35.prendiamo 36.ha perso 37.abitava 38.incontrerò 39.hanno costruito 40.usciremo 41.B 42.A 43.A 44.A 45.A 46.C 47.B 48.C 49.C 50.A 51.A 52.A 53.B 54.B 55.A 56.A-1 57.B-2 58.C-3 59.D-4 60.E-5 61.F-6 62.G-7 63.H-8 64.I-9 65.J-10
 
@@ -528,68 +599,99 @@ J. Dove parcheggio la bicicletta? — 10. Davanti alla stazione, c'è un portabi
 
 ### 1. Ascolto（听力）⏱ 约 30 分钟
 
-**Prova 1 — 7 短对话，四选一（听力原文）**&#x44;1. A: Il nuovo piano urbanistico prevede più zone pedonali? B: Sì, nel centro storico. → Cosa prevede il piano?
+> 三部分：Prova 1（7 短对话，四选一，1–7）；Prova 2（1 长对话/访谈，四选一，8–14）；Prova 3（1 独白，判断正误 Vero/Falso，15–26）。
 
-D2. A: Quanti sensori installiamo? B: Duecento, per il traffico e l'inquinamento. → I sensori servono per…
+**Prova 1 — 7 短对话（四选一）**
 
-D3. A: La smart city riduce i costi? B: Sì, soprattutto l'energia. → Cosa risparmia?
+> D1. A: Il nuovo piano urbanistico prevede più zone pedonali? B: Sì, nel centro storico.
+> D2. A: Quanti sensori installiamo? B: Duecento, per il traffico e l'inquinamento.
+> D3. A: La smart city riduce i costi? B: Sì, soprattutto l'energia.
+> D4. A: I cittadini accettano il controllo dei dati? B: A metà, c'è chi teme la privacy.
+> D5. A: Quando parte il progetto? B: Nel 2027, dopo la gara d'appalto.
+> D6. A: Il verde urbano è incluso? B: Certo, venti ettari di parchi.
+> D7. A: Chi finanzia? B: Comune ed Europa, al 50%.
 
-D4. A: I cittadini accettano il controllo dei dati? B: A metà, c'è chi teme la privacy. → Atteggiamento dei cittadini?
+**Prova 2 — 1 长对话/访谈（四选一，8–14）**
 
-D5. A: Quando parte il progetto? B: Nel 2027, dopo la gara d'appalto. → Quando parte?
+> Giornalista: Professore, cos'è esattamente una smart city?
+> Prof. Villa: È una città che usa dati e tecnologie per servizi migliori. Ma attenzione: non è solo efficienza, è anche inclusione sociale.
+> Giornalista: Ci sono rischi?
+> Prof. Villa: Sì, la sorveglianza dei dati e la disuguaglianza digitale. Per questo l'urbanistica deve rimanere umana.
+> Giornalista: Un esempio italiano?
+> Prof. Villa: Milano, con il controllo del traffico, e Bologna, con i dati sui rifiuti.
 
-D6. A: Il verde urbano è incluso? B: Certo, venti ettari di parchi. → C'è il verde?
+**Prova 3 — Conferenza sulle smart city（Vero/Falso, 15–26）**
 
-D7. A: Chi finanzia? B: Comune ed Europa, al 50%. → Chi paga?
+> Una città intelligente usa i dati per migliorare la vita. A Barcellona i semafori si regolano da soli e il traffico è calato del 20%. I sensori controllano l'inquinamento e l'illuminazione pubblica si accende solo quando serve. Ma l'urbanistica non è solo tecnologia: serve anche verde e spazi per le persone. Alcuni criticano il controllo dei dati personali. Il futuro dell'urbanistica unisce efficienza e benessere sociale.
 
-Domande (1–7) su ciascun dialogo.
+**题目（1–26）**
 
-**Prova 2 — 1 长对话/访谈，四选一（7 题，听力原文）**&#x47;iornalista: Professore, cos'è esattamente una smart city?
-
-Prof. Villa: È una città che usa dati e tecnologie per servizi migliori. Ma attenzione: non è solo efficienza, è anche inclusione sociale.
-
-Giornalista: Ci sono rischi?
-
-Prof. Villa: Sì, la sorveglianza dei dati e la disuguaglianza digitale. Per questo l'urbanistica deve rimanere umana.
-
-Giornalista: Un esempio italiano?
-
-Prof. Villa: Milano, con il controllo del traffico, e Bologna, con i dati sui rifiuti.
-
-Domande (8–14): 8. Definizione di smart city… 9. Secondo il prof. serve anche… 10. Il rischio principale… 11. La disuguaglianza… 12. L'urbanistica deve… 13. Milano è citata per… 14. Bologna per…
-
-**Prova 3 — 1 独白，判断正误（Vero/Falso，12 题）**　← 改革点：判断正误
-
-> 「听力原文（模拟音频文本）」于各 prova 前给出。
-
-**Testo Prova 3 — Conferenza sulle smart city**«Una città intelligente usa i dati per migliorare la vita. A Barcellona i semafori si regolano da soli e il traffico è calato del 20%. I sensori controllano l'inquinamento e l'illuminazione pubblica si accende solo quando serve. Ma l'urbanistica non è solo tecnologia: serve anche verde e spazi per le persone. Alcuni criticano il controllo dei dati personali. Il futuro dell'urbanistica unisce efficienza e benessere sociale.»
-
-Domande Vero/Falso (1–12):
-
-1. Una città intelligente usa i dati per migliorare la vita. (V)
-2. A Barcellona il traffico è aumentato del 20%. (F)
-3. I sensori controllano l'inquinamento. (V)
-4. L'illuminazione pubblica si accende sempre, giorno e notte. (F)
-5. L'urbanistica è solo tecnologia, secondo il testo. (F)
-6. Servono anche verde e spazi per le persone. (V)
-7. Nessuno critica il controllo dei dati personali. (F)
-8. Il futuro unisce efficienza e benessere sociale. (V)
-9. I semafori a Barcellona si regolano automaticamente. (V)
-10. Le smart city non hanno costi. (F)
-11. Il traffico a Barcellona è calato del 20%. (V)
-12. La tecnologia sostituisce del tutto le persone. (F)
+* P1: 1. Cosa prevede il nuovo piano urbanistico? a) Più parcheggi b) Più zone pedonali nel centro storico c) Nuove autostrade；2. I sensori servono per… a) traffico e inquinamento b) illuminazione c) sicurezza；3. La smart city riduce soprattutto i costi… a) dell'acqua b) dell'energia c) dei trasporti；4. I cittadini… a) accettano tutti b) sono a metà: alcuni temono la privacy c) rifiutano tutti；5. Il progetto parte… a) nel 2027 b) nel 2020 c) subito；6. Il verde urbano… a) non è previsto b) è incluso: venti ettari di parchi c) è solo un progetto；7. Finanziano… a) solo il Comune b) Comune ed Europa al 50% c) i privati
+* P2: 8. Secondo il prof. Villa, una smart city usa dati e tecnologie per… a) servizi migliori b) aumentare le tasse c) ridurre i parchi；9. Oltre all'efficienza serve… a) inclusione sociale b) più sorveglianza c) meno tecnologia；10. Il rischio principale è… a) la mancanza di fondi b) la sorveglianza dei dati e la disuguaglianza digitale c) la lentezza dei lavori；11. La disuguaglianza digitale è… a) un rischio da considerare b) un vantaggio c) un'invenzione；12. L'urbanistica deve rimanere… a) umana b) solo tecnica c) segreta；13. Milano è citata per… a) i dati sui rifiuti b) il controllo del traffico c) i parchi；14. Bologna è citata per… a) i dati sui rifiuti b) il controllo del traffico c) le biciclette
+* P3: 15. Una città intelligente usa i dati per migliorare la vita. (Vero / Falso)；16. A Barcellona il traffico è aumentato del 20%. (Vero / Falso)；17. I sensori controllano l'inquinamento. (Vero / Falso)；18. L'illuminazione pubblica si accende sempre, giorno e notte. (Vero / Falso)；19. L'urbanistica è solo tecnologia, secondo il testo. (Vero / Falso)；20. Servono anche verde e spazi per le persone. (Vero / Falso)；21. Nessuno critica il controllo dei dati personali. (Vero / Falso)；22. Il futuro unisce efficienza e benessere sociale. (Vero / Falso)；23. I semafori a Barcellona si regolano automaticamente. (Vero / Falso)；24. Le smart city non hanno costi. (Vero / Falso)；25. Il traffico a Barcellona è calato del 20%. (Vero / Falso)；26. La tecnologia sostituisce del tutto le persone. (Vero / Falso)
 
 ### 2. Lettura（阅读）⏱ 约 50 分钟
 
-**Prova 1 — Testo 300–400 词 + 7 单选**（articolo di urbanistica）
+> 三部分：Prova 1（testo + 7 单选，13–19）；Prova 2（testi pratici + Vero/Falso 14 题，20–33）；Prova 3（11 句排序）。
 
-_Testo_: L'urbanistica contemporanea si trova a un bivio. Da un lato, la cosiddetta "città intelligente" promette di ottimizzare risorse e mobilità grazie a sensori, reti e intelligenza artificiale; dall'altro, cresce la consapevolezza che una città non è soltanto un insieme di infrastrutture, ma una comunità di persone. Le amministrazioni più avanzate stanno dunque sperimentando un modello ibrido: algoritmi al servizio del bene comune, non viceversa. A Copenhagen, le piste ciclabili sono protette dal traffico grazie a dati sulle correnti di pedoni; a Singapore, il raffreddamento urbano usa il verde per combattere l'isola di calore. Tuttavia, esperti come la sociologa Anna Riboldi avvertono: senza partecipazione cittadina, la smart city rischia di diventare uno strumento di controllo. La sfida, in sintesi, non è tecnologica ma politica: decidere chi governa i dati e a chi appartengono gli spazi. Solo così l'urbanistica potrà essere davvero sostenibile.
+**Prova 1 — Testo: Città intelligente, città umana（7 单选）**
 
-Domande (1–7): 1. Il bivio dell'urbanistica riguarda… 2. La "città intelligente" promette di… 3. Il modello ibrido mette… 4. A Copenhagen le piste ciclabili… 5. A Singapore il verde serve a… 6. Secondo Riboldi, senza partecipazione… 7. La vera sfida è…
+L'urbanistica contemporanea si trova a un bivio. Da un lato, la cosiddetta "città intelligente" promette di ottimizzare risorse e mobilità grazie a sensori, reti e intelligenza artificiale; dall'altro, cresce la consapevolezza che una città non è soltanto un insieme di infrastrutture, ma una comunità di persone. Le amministrazioni più avanzate stanno dunque sperimentando un modello ibrido: algoritmi al servizio del bene comune, non viceversa. A Copenhagen, le piste ciclabili sono protette dal traffico grazie a dati sulle correnti di pedoni; a Singapore, il raffreddamento urbano usa il verde per combattere l'isola di calore. Tuttavia, esperti come la sociologa Anna Riboldi avvertono: senza partecipazione cittadina, la smart city rischia di diventare uno strumento di controllo. La sfida, in sintesi, non è tecnologica ma politica: decidere chi governa i dati e a chi appartengono gli spazi. Solo così l'urbanistica potrà essere davvero sostenibile.
 
-**Prova 2 — Testi pratici（avviso/notifica/email）+ 判断正误（Vero/Falso，14 题）**　← 改革点：判断正误
+13. Il bivio dell'urbanistica riguarda… a) il costo dei sensori b) la scelta tra tecnologia e comunità c) il numero di abitanti
 
-**Prova 3 — 11 句排序**（ricostruisci un saggio breve su città intelligenti）
+14. La "città intelligente" promette di… a) ottimizzare risorse e mobilità b) ridurre la popolazione c) eliminare i trasporti
+
+15. Il modello ibrido mette… a) il mercato al centro b) i sensori sopra le persone c) la tecnologia al servizio del bene comune
+
+16. A Copenhagen le piste ciclabili… a) sono state chiuse b) sono protette dal traffico grazie ai dati c) non esistono
+
+17. A Singapore il verde serve a… a) combattere l'isola di calore b) decorare le strade c) aumentare il traffico
+
+18. Secondo Riboldi, senza partecipazione la smart city rischia di… a) costare troppo b) funzionare male c) diventare uno strumento di controllo
+
+19. La vera sfida è… a) solo tecnologica b) politica: chi governa i dati e a chi appartengono gli spazi c) economica
+
+**Prova 2 — Testi pratici: avviso del Comune + email dell'assessore (Vero/Falso, 20–33)**
+
+Testo A — Avviso del Comune:
+
+Il Comune di Trento avvia il progetto «Quartiere Nord intelligente». Dal 3 marzo saranno installati 200 sensori per misurare la qualità dell'aria e il traffico. I dati saranno pubblici e consultabili sul sito del Comune. I lampioni si accenderanno solo quando passa qualcuno. Il progetto costa 1,2 milioni di euro, finanziati per metà dall'Unione Europea. I cittadini possono partecipare a due incontri pubblici, il 10 e il 24 marzo, nella sala del quartiere. Chi non ha internet può chiedere i dati in formato cartaceo allo sportello.
+
+Testo B — Email dell'assessore ai residenti:
+
+Gentili residenti, vi scrivo per invitarvi agli incontri del 10 e del 24 marzo. Il progetto non è solo tecnologia: vogliamo più verde e più spazi per le persone. Per questo nel 2026 apriremo un nuovo parco vicino alla scuola. Alcune associazioni hanno criticato il controllo dei dati: per questo abbiamo creato un comitato di cittadini che verificherà come vengono usati. La trasparenza è una priorità. Cordiali saluti, Assessore Anna Conti.
+
+20. Il progetto «Quartiere Nord intelligente» è del Comune di Trento.  ☐ Vero ☐ Falso
+21. I sensori saranno installati a partire dal 3 marzo.  ☐ Vero ☐ Falso
+22. I dati saranno segreti e non consultabili.  ☐ Vero ☐ Falso
+23. I lampioni si accenderanno solo quando passa qualcuno.  ☐ Vero ☐ Falso
+24. Il progetto costa 2,1 milioni di euro.  ☐ Vero ☐ Falso
+25. L'Unione Europea finanzia metà del progetto.  ☐ Vero ☐ Falso
+26. Gli incontri pubblici sono previsti a maggio.  ☐ Vero ☐ Falso
+27. I cittadini senza internet possono chiedere i dati in formato cartaceo.  ☐ Vero ☐ Falso
+28. L'assessore scrive che il progetto è solo tecnologia.  ☐ Vero ☐ Falso
+29. Nel 2026 aprirà un nuovo parco vicino alla scuola.  ☐ Vero ☐ Falso
+30. Alcune associazioni hanno apprezzato il controllo dei dati.  ☐ Vero ☐ Falso
+31. Un comitato di cittadini verificherà come vengono usati i dati.  ☐ Vero ☐ Falso
+32. Secondo l'assessore, la trasparenza è una priorità.  ☐ Vero ☐ Falso
+33. Il progetto prevede anche più verde e più spazi per le persone.  ☐ Vero ☐ Falso
+
+**Prova 3 — Ordina 11 frasi (34–44)**
+
+A. Così la città diventa più sostenibile e più giusta.
+B. I cittadini devono poter decidere come usare i dati.
+C. Le città intelligenti raccolgono dati ogni giorno.
+D. A Barcellona il traffico è calato del 20%.
+E. Alcuni temono il controllo sulla vita privata.
+F. Servono verde, scuole e spazi per le persone.
+G. I dati permettono di prendere decisioni migliori.
+H. La sfida non è tecnologica, ma politica.
+I. Tuttavia la tecnologia da sola non basta.
+J. Per questo servono regole chiare e trasparenti.
+K. I sensori misurano traffico, aria e consumi.
+
+> ✅ Ordine corretto: C K G D I F E J B A H
 
 ### 3. Analisi delle strutture（语法）⏱ 约 60 分钟 ｜ 65 题（4 部分）
 
@@ -616,7 +718,9 @@ Domande (1–7): 1. Il bivio dell'urbanistica riguarda… 2. La "città intellig
 19. La conferenza \_\_\_ (si) è svolta online.
 20. Contiamo \_\_\_ (su) una gestione partecipativa.
 
-**Parte 2 — 动词变位（直陈/条件/虚拟，20 空）**&#x32;1. Se ci \_\_\_ (essere) più piste ciclabili, userei meno l'auto.
+**Parte 2 — 动词变位（直陈/条件/虚拟，20 空）**
+
+21. Se ci \_\_\_ (essere) più piste ciclabili, userei meno l'auto.
 
 22\. L'amministrazione \_\_\_ (volere) ridurre l'inquinamento entro il 2030.
 
@@ -656,7 +760,9 @@ Domande (1–7): 1. Il bivio dell'urbanistica riguarda… 2. La "città intellig
 
 40\. Mi auguro che questa strada \_\_\_ (diventare) pedonale.
 
-**Parte 3 — 完形近义辨析（15 题）**&#x34;1. Il traffico è \_\_\_ ridotto grazie ai sensori. A) sentitamente B) sensibilmente C) sensitivamente
+**Parte 3 — 完形近义辨析（15 题）**
+
+41. Il traffico è \_\_\_ ridotto grazie ai sensori. A) sentitamente B) sensibilmente C) sensitivamente
 
 42\. Una pianificazione \_\_\_ richiede ascolto. A) occhialuta B) occulta C) oculata
 
@@ -686,7 +792,7 @@ Domande (1–7): 1. Il bivio dell'urbanistica riguarda… 2. La "città intellig
 
 55\. La tecnologia deve \_\_\_ al bene comune. A) servirsi B) servire C) serrare
 
-**Parte 4 — 情景交际（10 组）**　_Abbina A–J con 1–10._&#x41;. Le dispiace se ampliamo la stazione? — 1. A patto che non taglino il parco.
+**Parte 4 — 情景交际（10 组）**　_Abbina A–J con 1–10._A. Le dispiace se ampliamo la stazione? — 1. A patto che non taglino il parco.
 
 B. Cosa ne pensa del controllo dei dati? — 2. È una questione di libertà, non solo tecnica.
 
@@ -720,9 +826,9 @@ J. Possiamo usare i sensori? — 10. Sì, ma nel rispetto della privacy.
 
 ### ✅ B2 答案与评分
 
-**Ascolto**：Prova1/2 四选一按原文；Prova3 Vero/Falso campione: 1.V 2.F 3.V 4.V 5.F 6.V 7.F 8.V 9.F 10.V 11.F 12.V
+**Ascolto**：P1: 1-b, 2-a, 3-b, 4-b, 5-a, 6-b, 7-b；P2: 8-a, 9-a, 10-b, 11-a, 12-a, 13-b, 14-a；P3: 15-v, 16-f, 17-v, 18-f, 19-f, 20-v, 21-f, 22-v, 23-v, 24-f, 25-v, 26-f
 
-**Lettura**：Prova1 7 单选；Prova2 14 Vero/Falso；Prova3 ordine 11 frasi.
+**Lettura**：P1: 13-b, 14-a, 15-c, 16-b, 17-a, 18-c, 19-b；P2: 20-v, 21-v, 22-f, 23-v, 24-f, 25-v, 26-f, 27-v, 28-f, 29-v, 30-f, 31-v, 32-v, 33-v；P3: Ordine: C→K→G→D→I→F→E→J→B→A→H
 
 **Analisi**：1.il 2.ciò 3.più 4.quali 5.di 6.i 7.un 8.sono 9.le 10.l' 11.lo 12.che 13.gli 14.quel 15.sono 16.a 17.un 18.i 19.si 20.su 21.fossero 22.vuole 23.siano 24.ha approvato 25.potrei 26.sostengono 27.aumenti 28.si è tenuta 29.faremmo 30.diventi 31.starebbe 32.rilevano 33.subisca 34.presenterà 35.partecipassi 36.sarebbe 37.ha finanziato 38.cresca 39.fosse 40.diventi 41.B 42.C 43.A 44.C 45.B 46.A 47.C 48.A 49.B 50.C 51.C 52.B 53.A 54.C 55.B 56.A-1 57.B-2 58.C-3 59.D-4 60.E-5 61.F-6 62.G-7 63.H-8 64.I-9 65.J-10
 
@@ -871,7 +977,9 @@ L. Nessuna di queste misure funziona, però, se gli abitanti non sono messi in c
 19. La zona \_\_\_ (dove) sorgerà il nuovo museo è centrale.
 20. Benché \_\_\_ (benché) il quartiere sia bello, i prezzi escludono molti.
 
-**Parte 2 — 综合语法填空（时态/diatesi/modo，20 空）**&#x32;1. Se \_\_\_ (essere) stato ascoltato, il quartiere non avrebbe protestato.
+**Parte 2 — 综合语法填空（时态/diatesi/modo，20 空）**
+
+21. Se \_\_\_ (essere) stato ascoltato, il quartiere non avrebbe protestato.
 
 22\. È opportuno che il piano \_\_\_ (essere) rivisto dai cittadini.
 
@@ -911,7 +1019,9 @@ L. Nessuna di queste misure funziona, però, se gli abitanti non sono messi in c
 
 40\. \_\_\_ (Nonostante) le polemiche, il sindaco ha confermato il piano.
 
-**Parte 3 — 四近义词选词（15 题）**&#x34;1. La gentrificazione \_\_\_ lentamente il tessuto sociale del quartiere. A) rosicchia B) consuma C) logora D) eroda
+**Parte 3 — 四近义词选词（15 题）**
+
+41. La gentrificazione \_\_\_ lentamente il tessuto sociale del quartiere. A) rosicchia B) consuma C) logora D) eroda
 
 42\. Il comune ha \_\_\_ un piano urbanistico partecipativo. A) elaborato B) lavorato C) fabbricato D) cucito
 
@@ -941,7 +1051,9 @@ L. Nessuna di queste misure funziona, però, se gli abitanti non sono messi in c
 
 55\. Occorre \_\_\_ tra sviluppo economico e coesione sociale. A) bilanciare B) pesare C) misurare D) calcolare
 
-**Parte 4 — 短文改写（10 题：attiva→passiva, discorso diretto→indiretto）**&#x35;6. Trasforma in passiva: «La giunta ha approvato il piano urbanistico.»
+**Parte 4 — 短文改写（10 题：attiva→passiva, discorso diretto→indiretto）**
+
+56. Trasforma in passiva: «La giunta ha approvato il piano urbanistico.»
 
 57\. Trasforma in passiva: «La speculazione edilizia sta cacciando le famiglie povere.»
 
@@ -1137,7 +1249,9 @@ N. Tali dispositivi non hanno soltanto un valore economico: insegnano a chi li a
 19. \_\_\_ (Non) solo il centro, ma anche la periferia.
 20. \_\_\_ (Affinché) la città resti aperta, occorre vigilare.
 
-**Parte 2 — 综合语法/语域填空（20 空）**&#x32;1. L'amministrazione \_\_\_ (avrebbe) dovuto consultare i cittadini.
+**Parte 2 — 综合语法/语域填空（20 空）**
+
+21. L'amministrazione \_\_\_ (avrebbe) dovuto consultare i cittadini.
 
 22\. È auspicabile che tale spazio \_\_\_ (sia) preservato.
 
@@ -1177,7 +1291,9 @@ N. Tali dispositivi non hanno soltanto un valore economico: insegnano a chi li a
 
 40\. Che \_\_\_ (si) realizzi finalmente un'urbanistica dei diritti.
 
-**Parte 3 — 四近义词/语域选词（15 题）**&#x34;1. Il diritto alla città \_\_\_ un orizzonte normativo. A) è B) costituisce C) fa D) rappresenta
+**Parte 3 — 四近义词/语域选词（15 题）**
+
+41. Il diritto alla città \_\_\_ un orizzonte normativo. A) è B) costituisce C) fa D) rappresenta
 
 42\. La privatizzazione \_\_\_ progressivamente lo spazio pubblico. A) mangia B) divora C) erode D) assorbe
 
@@ -1207,7 +1323,9 @@ N. Tali dispositivi non hanno soltanto un valore economico: insegnano a chi li a
 
 55\. Serve un'urbanistica che \_\_\_ i diritti. A) centra B) tuteli C) copre D) tiene
 
-**Parte 4 — 短文改写/句法（10 题）**&#x35;6. Trasforma in passiva: «La mercificazione ha cancellato il carattere pubblico della piazza.»
+**Parte 4 — 短文改写/句法（10 题）**
+
+56. Trasforma in passiva: «La mercificazione ha cancellato il carattere pubblico della piazza.»
 
 57\. Trasforma con "si" passivante: «Le amministrazioni devono tutelare il diritto alla città.»
 

@@ -542,6 +542,14 @@ def build_question(num, text, ans, variant=''):
     t = text.strip()
     if not t:
         return None
+    # 行内参考答案标记（开放题）：⟦rif: …⟧
+    ref_inline = None
+    mref = re.search(r'⟦\s*rif\s*[:：]\s*(.+?)\s*⟧', t)
+    if mref:
+        ref_inline = mref.group(1).strip()
+        t = (t[:mref.start()] + t[mref.end():]).strip()
+    if ref_inline:
+        ans = ref_inline
     # TF：末尾 (Vero / Falso) 或 ☐ Vero ☐ Falso
     if is_tf_line(t):
         inline_v = inline_tf_val(t)
@@ -937,7 +945,7 @@ def stream_questions(lines, lookup, variant='', state=None):
                         j = k
                         continue
                     break
-                if QNUM.match(t):
+                if QNUM.match(t) or MARK_RE.match(t):
                     break
                 joined_so_far = ' '.join(x for x in block if x)
                 if not has_opts(joined_so_far) and (is_opt_line(t) or is_tf_line(t)):
@@ -1385,7 +1393,8 @@ def render_lettura(lines, ans_mod, ctx):
                 tbuf.append(same)
             continue
         inner = re.sub(r'^>\s?', '', s).strip() if s.startswith('>') else s
-        isq = bool(QNUM.match(inner)) and (has_opts(inner) or is_tf_line(inner) or bool(re.search(r'_{2,}', inner))) \
+        isq = bool(QNUM.match(inner)) and (has_opts(inner) or is_tf_line(inner) or bool(re.search(r'_{2,}', inner))
+                                            or bool(PAIR_LINE_RE.match(inner)) or '⟦rif' in inner) \
             and not OPT_DEF_RE.match(inner)
         if qbuf or isq:
             if not qbuf:
