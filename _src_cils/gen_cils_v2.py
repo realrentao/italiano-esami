@@ -1582,8 +1582,11 @@ select.match-sel{max-width:100%;box-sizing:border-box}
 """
 
 CILS_CSS += "\n" + open(os.path.join(SRC_DIR, 'scoring.css'), encoding='utf-8').read()
-# 评分引擎（提交后判分：客观题 20 分制折算 + 主观题自评量表）
+# 学习工具层：作答自动保存 / 吸顶模块导航 / 音频倍速
+CILS_CSS += "\n" + open(os.path.join(SRC_DIR, 'study_tools.css'), encoding='utf-8').read()
+# 评分引擎（提交后判分：客观题 20 分制折算 + 主观题自评量表）+ 学习工具层脚本
 CILS_JS = open(os.path.join(SRC_DIR, 'scoring.js'), encoding='utf-8').read()
+CILS_JS += "\n" + open(os.path.join(SRC_DIR, 'study_tools.js'), encoding='utf-8').read()
 
 
 def render_level(level_code, level_raw, level_line, sub_it, sub_zh, vol_num, theme_it, vol_label=''):
@@ -1741,10 +1744,10 @@ footer a{color:var(--wine);text-decoration:none}
             '<title>CILS 模拟题库 · 全套（Vol.1–5，A1–C2）</title>\n<style>%s</style>\n</head>\n<body>\n'
             '<header class="top">\n  <a class="home" href="../index.html">← 返回首页 italiano-esami</a>\n'
             '  <div class="ttl">CILS 模拟题库 · 全套</div>\n'
-            '  <div class="sub">Vol.1 – Vol.5 · 每卷 A1–C2 六级 · 真人意大利语发音音频 + 自动判分 + 口语评分系统</div>\n</header>\n<main>\n'
+            '  <div class="sub">Vol.1 – Vol.5 · 每卷 A1–C2 六级 · 真人发音音频 + 20 分制自动判分 + 写作/口语自评 · 自动存档 + 模块导航 + 听力倍速</div>\n</header>\n<main>\n'
             '  <div class="intro">\n    本套题库严格按 CILS（锡耶纳大学 Università per Stranieri di Siena）近年真题五大模块结构命题，每卷一个宏观主题，六级子主题螺旋上升。'
             '每卷含听力（Ascolto，edge-tts 真人发音音频 + 可折叠原文）、阅读（Lettura）、语法分析（Analisi delle strutture）、写作（Produzione scritta）、口语（Produzione orale）五大模块。'
-            '提交后客观题自动判分，写作 / 口语展开参考答案与评分要点供自评。点击任意卷进入对应考试页面。\n  </div>\n'
+            '提交后按 CILS 20 分制逐模块判分：客观题自动批改（完形按空计分），写作 / 口语 / 改写对照参考答案自评后实时计入总分。页面支持作答自动保存（刷新或误关后可恢复）、吸顶模块导航与听力 0.75×–1.5× 倍速。点击任意卷进入对应考试页面。\n  </div>\n'
             '  <div class="vol-grid">\n%s\n  </div>\n</main>\n'
             '<footer>CILS 模拟题库生成系统 · 音频由 edge-tts (it-IT-ElsaNeural) 生成</footer>\n</body>\n</html>\n' % (
                 hub_css, '\n'.join(cards)))

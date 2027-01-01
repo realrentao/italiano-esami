@@ -951,6 +951,15 @@ except OSError as _e:
     print("ENGINE LOAD FAIL", _e)
 
 
+# 学习工具层（与 CILS 共用源文件）：作答自动保存 / 吸顶模块导航 / 音频倍速
+_SHARED_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '_src_cils')
+try:
+    CSS = CSS + "\n" + open(os.path.join(_SHARED_DIR, 'study_tools.css'), encoding='utf-8').read()
+    JS = JS + "\n" + open(os.path.join(_SHARED_DIR, 'study_tools.js'), encoding='utf-8').read()
+except OSError as _e:
+    print("STUDY TOOLS LOAD FAIL", _e)
+
+
 def build_page(lv):
     body = ""
     for sec in lv["sections"]:
